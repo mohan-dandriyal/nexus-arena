@@ -24,13 +24,12 @@
       "hoursShort": "10:00 – 02:00",
       "openDaily": "Open daily · 10:00 – 02:00",
       "addressShort": "Level 2, Nexus District",
-      "address": "Level 2, 88 Arcade Street, Nexus District",
+      "address": "123 Main St, New York, NY, USA",
       "addressLines": [
-        "Level 2, 88 Arcade Street",
-        "Nexus District"
+        "123 Main St, New York, NY, USA"
       ],
-      "phone": "+1 (555) 014-2020",
-      "email": "hello@nexusarena.example",
+      "phone": "+1 (000) 000-0000",
+      "email": "info@xyz.com",
       "hours": [
         {
           "days": "Monday – Thursday",
