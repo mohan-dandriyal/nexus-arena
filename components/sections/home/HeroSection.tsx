@@ -89,7 +89,7 @@ export default function HeroSection() {
         </div>
         <div className="flex items-center gap-2">
           <span className="slide-counter"><b>0{index + 1}</b> / 0{features.length}</span>
-          <button className="arena-step" type="button" aria-label={paused ? UiData.carousel.play : UiData.carousel.pause} onClick={() => setPaused(value => !value)}>{paused ? <Play size={16}/> : <Pause size={16}/>}</button>
+          {/* <button className="arena-step" type="button" aria-label={paused ? UiData.carousel.play : UiData.carousel.pause} onClick={() => setPaused(value => !value)}>{paused ? <Play size={16}/> : <Pause size={16}/>}</button> */}
           <button className="arena-step" type="button" aria-label={UiData.carousel.previous} onClick={() => step(-1)}><ChevronLeft size={19}/></button>
           <button className="arena-step" type="button" aria-label={UiData.carousel.next} onClick={() => step(1)}><ChevronRight size={19}/></button>
         </div>

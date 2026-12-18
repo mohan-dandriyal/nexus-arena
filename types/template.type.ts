@@ -54,9 +54,15 @@ export type HeaderDataType = typeof HeaderData;
 export type FooterDataType = typeof FooterData;
 export type UiDataType = typeof UiData;
 export type FormsType = typeof FormsData;
-export type PageKey = keyof typeof PageData;
-export type PageEntry = (typeof PageData)[PageKey];
+type Pages = typeof PageData;
+/** Every entry in pages, including ones without their own banner (home, detail pages). */
+export type AnyPageKey = keyof Pages;
+/** Pages that have seo and a banner: the ones PageBanner and pageMetadata accept. */
+export type PageKey = { [K in AnyPageKey]: Pages[K] extends { seo: unknown; banner: unknown } ? K : never }[AnyPageKey];
+export type PageEntry = Pages[PageKey];
 export type PageBanner = PageEntry["banner"];
+/** The section list each page declares, e.g. { key: "Games", component: "NexusArenaGames1" }. */
+export type PageComponent = Pages[AnyPageKey]["components"][number];
 
 export type HeroDataType = typeof HeroData;
 export type HeroSlide = HeroDataType["slides"][number];
@@ -89,5 +95,5 @@ export const teams = TeamsData.items;
 export const articles = ArticlesData.items;
 export const playerStories = TestimonialData.items;
 export const gameGenres = Array.from(new Set(games.map(game => game.genre)));
-export const getPage = <K extends PageKey>(key: K): (typeof PageData)[K] => PageData[key];
+export const getPage = <K extends AnyPageKey>(key: K): Pages[K] => PageData[key];
 export const pageMetadata = (key: PageKey) => PageData[key].seo;
