@@ -1,6 +1,6 @@
 # Nexus Arena Esports & Gaming
 
-A 31-page website for a gaming venue and esports arena concept. The site includes eight homepage sections, a venue tour, gaming gear guide, membership options, session planning, a game catalog, a playable arcade, and esports and editorial pages, as well as a help center and sample player testimonials.
+A multi-page website for a gaming venue and esports arena concept: a 13-section homepage, venue tour, gaming gear guide, membership and pricing, a session planner, a game catalog, a playable arcade, esports and journal pages, a help center and player testimonials.
 
 ## Run locally
 
@@ -16,10 +16,21 @@ npm run lint
 npm run build
 ```
 
-The site uses Next.js App Router, Tailwind CSS, Framer Motion, Lucide React and React Icons. Routes live under `app/`. Page sections are grouped under `components/sections/`, with shared components in `components/common/` and `components/ui/`.
+## Project structure
 
-Venue imagery, game artwork and player portraits are stored as 3840-pixel-wide WebP masters under `public/art/`. Next.js serves responsive WebP derivatives at quality 92, with source sizes adjusted for cropped image slots. Barlow Condensed and Manrope are self-hosted under `public/fonts/` with their font licenses.
+- `app/` — routes (App Router), `globals.css` (base styles) and `motion.css` (header, footer, animations and section styles).
+- `components/common/` — `Header`, `Footer` and `Brand` (the logo, used in the header, footer and loading screen).
+- `components/sections/` — page sections, grouped by page; `shared/` holds sections used on several pages.
+- `components/ui/` — small helpers: icons, scroll reveal, count-up numbers.
+- `data/template.json` — **all site content**: text, links, navigation, games, events, prices, contact details and page metadata.
+- `types/template.type.ts` — reads `template.json`, exports each section's data and the TypeScript types derived from it.
 
-The venue, gaming setups, game catalog and esports listings and player testimonials are demonstration content. The session planner saves drafts in the current browser. Profiles, game saves, event saves and arcade scores are also stored locally.
+To change any text, edit `data/template.json`. Icons are referenced by name (for example `"Trophy"`) and mapped in `components/ui/Icon.tsx`; images are referenced by file name under `public/art/`.
 
-# nexus-arena
+## Assets
+
+The logo is `public/art/logo.png`. Venue imagery, game artwork and player portraits are WebP files under `public/art/`. Barlow Condensed and Manrope are self-hosted under `public/fonts/` with their font licenses.
+
+The venue, games, events, prices and testimonials are demonstration content. Forms and the session planner save to the current browser only; nothing is sent or booked.
+
+The site uses Next.js, Tailwind CSS, Framer Motion, Lucide React and React Icons.
