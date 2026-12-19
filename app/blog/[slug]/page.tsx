@@ -5,7 +5,6 @@ import { ArticleSection } from "@/components/sections/news/NewsSections";
 type Props = { params: Promise<{ slug: string }> };
 
 export const ensureStatic = "navigation";
-// Every slug is prebuilt, so the page may wait for params instead of streaming.
 export const instant = false;
 
 export function generateStaticParams() {
@@ -24,7 +23,6 @@ export async function generateMetadata({ params }: Props) {
   return { title, description };
 }
 
-export default async function Page({ params }: Props) {
-  const entry = await getEntry(params);
-  return <div className="shell inner-page"><ArticleSection article={entry}/></div>;
+export default async function BlogArticlePage({ params }: Props) {
+  return <div className="shell inner-page"><ArticleSection article={await getEntry(params)}/></div>;
 }

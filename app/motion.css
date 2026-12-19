@@ -5,7 +5,7 @@
 :root {
   --ease: cubic-bezier(.2, .7, .2, 1);
   --ease-spring: cubic-bezier(.34, 1.56, .64, 1);
-  --glow: 0 0 0 1px #dfff4855, 0 18px 50px -12px #dfff4840;
+  --glow: 0 0 0 1px #68bdff55, 0 18px 50px -12px #68bdff40;
 }
 
 html {
@@ -92,7 +92,7 @@ body {
 }
 
 .button-primary:hover {
-  box-shadow: 0 12px 32px -10px #dfff48aa;
+  box-shadow: 0 12px 32px -10px #68bdffaa;
 }
 
 .button svg {
@@ -164,7 +164,7 @@ body {
 }
 
 .topbar-social a:hover {
-  color: #141a06;
+  color: #091a2c;
   background: var(--accent);
   transform: translateY(-2px) rotate(-8deg);
 }
@@ -210,7 +210,7 @@ body {
 
 .brand:hover .brand-logo {
   transform: scale(1.04);
-  filter: drop-shadow(0 0 16px #dfff4866);
+  filter: drop-shadow(0 0 16px #68bdff66);
 }
 
 @media (max-width: 690px) {
@@ -301,7 +301,7 @@ body {
 }
 
 .nav-item > a[aria-current] {
-  color: #141a06;
+  color: #091a2c;
 }
 
 .nav-item > a[aria-current]::before {
@@ -314,7 +314,7 @@ body {
   z-index: -1;
   border-radius: 6px;
   background: var(--accent);
-  box-shadow: 0 6px 24px -6px #dfff48aa;
+  box-shadow: 0 6px 24px -6px #68bdffaa;
 }
 
 .nav-caret {
@@ -406,7 +406,7 @@ body {
   right: 0;
   bottom: -1px;
   height: 2px;
-  background: linear-gradient(90deg, #8fb800, var(--accent));
+  background: linear-gradient(90deg, #4b9de3, var(--accent));
   box-shadow: 0 0 10px var(--accent);
   transform-origin: left;
 }
@@ -500,7 +500,7 @@ body {
   inset: auto -10% -40% 30%;
   height: 70%;
   z-index: -1;
-  background: radial-gradient(ellipse, #dfff4822, transparent 65%);
+  background: radial-gradient(ellipse, #68bdff22, transparent 65%);
   pointer-events: none;
   animation: glow-drift 9s ease-in-out infinite alternate;
 }
@@ -525,7 +525,7 @@ body {
 }
 
 .arena-hero-copy h1 em {
-  text-shadow: 0 0 40px #dfff4855;
+  text-shadow: 0 0 40px #68bdff55;
 }
 
 .hero-float-card {
@@ -618,7 +618,7 @@ body {
 
 .slide-progress span.is-done {
   transform: scaleX(1);
-  background: #dfff4866;
+  background: #68bdff66;
 }
 
 @keyframes slide-fill {
@@ -645,7 +645,7 @@ body {
 
 .arena-step:hover {
   transform: scale(1.08);
-  background: #222a12;
+  background: #162a45;
 }
 
 .arena-quick-links {
@@ -680,7 +680,7 @@ body {
 .arena-quick-links a:hover .arena-quick-icon {
   transform: rotate(-10deg) scale(1.12);
   background: var(--accent);
-  color: #141a06;
+  color: #091a2c;
 }
 
 .arena-quick-links strong {
@@ -785,7 +785,7 @@ body {
 
 .game-card:hover .card-arrow {
   background: var(--accent);
-  color: #141a06;
+  color: #091a2c;
   transform: rotate(45deg);
 }
 
@@ -826,7 +826,7 @@ body {
   position: absolute;
   inset: 0;
   z-index: -1;
-  background: radial-gradient(circle at var(--mx, 50%) var(--my, 0%), #dfff4818, transparent 55%);
+  background: radial-gradient(circle at var(--mx, 50%) var(--my, 0%), #68bdff18, transparent 55%);
   opacity: 0;
   transition: opacity .4s;
 }
@@ -836,7 +836,7 @@ body {
 }
 
 .info-card:hover {
-  border-color: #5c6a2c;
+  border-color: #476b94;
   transform: translateY(-5px);
   box-shadow: 0 24px 50px -24px #000;
 }
@@ -886,7 +886,7 @@ form.info-card:hover {
 }
 
 .faq-list details:hover {
-  border-color: #5c6a2c;
+  border-color: #476b94;
 }
 
 .faq-list summary svg {
@@ -990,14 +990,14 @@ tbody tr:hover {
   height: 46px;
   border-radius: 10px;
   color: var(--accent);
-  background: #dfff4814;
+  background: #68bdff14;
   transition: transform .45s var(--ease-spring), background .3s, color .3s;
 }
 
 .stat-item:hover .stat-icon {
   transform: rotate(-10deg) scale(1.1);
   background: var(--accent);
-  color: #141a06;
+  color: #091a2c;
 }
 
 /* ---------- About split ---------- */
@@ -1048,8 +1048,8 @@ tbody tr:hover {
   padding: 18px 22px;
   border-radius: 12px;
   background: var(--accent);
-  color: #141a06;
-  box-shadow: 0 20px 40px -14px #dfff4877;
+  color: #091a2c;
+  box-shadow: 0 20px 40px -14px #68bdff77;
   animation: float-y 5s ease-in-out infinite;
 }
 
@@ -1130,7 +1130,7 @@ tbody tr:hover {
 
 .service-card:hover {
   transform: translateY(-8px);
-  border-color: #5c6a2c;
+  border-color: #476b94;
   background: #1b2029;
 }
 
@@ -1148,7 +1148,7 @@ tbody tr:hover {
 }
 
 .service-card:hover .service-num {
-  color: #dfff4824;
+  color: #68bdff24;
 }
 
 .service-icon {
@@ -1158,15 +1158,15 @@ tbody tr:hover {
   height: 60px;
   border-radius: 14px;
   color: var(--accent);
-  background: #dfff4812;
-  border: 1px solid #dfff4830;
+  background: #68bdff12;
+  border: 1px solid #68bdff30;
   transition: transform .5s var(--ease-spring), background .3s, color .3s;
 }
 
 .service-card:hover .service-icon {
   transform: rotate(-10deg) scale(1.1);
   background: var(--accent);
-  color: #141a06;
+  color: #091a2c;
 }
 
 .service-card h3 {
@@ -1240,7 +1240,7 @@ tbody tr:hover {
 }
 
 .why-item:hover {
-  border-color: #5c6a2c;
+  border-color: #476b94;
   transform: translateY(-5px);
 }
 
@@ -1262,7 +1262,7 @@ tbody tr:hover {
   height: 48px;
   border-radius: 10px;
   color: var(--accent);
-  background: #dfff4812;
+  background: #68bdff12;
   transition: transform .5s var(--ease-spring);
 }
 
@@ -1291,7 +1291,7 @@ tbody tr:hover {
 
 .price-card:hover {
   transform: translateY(-10px);
-  border-color: #5c6a2c;
+  border-color: #476b94;
   box-shadow: 0 30px 60px -30px #000;
 }
 
@@ -1309,7 +1309,7 @@ tbody tr:hover {
   padding: 6px 12px;
   border-radius: 30px;
   background: var(--accent);
-  color: #141a06;
+  color: #091a2c;
   font-size: 11px;
   font-weight: 850;
   letter-spacing: .1em;
@@ -1359,7 +1359,7 @@ tbody tr:hover {
 
 .price-card li svg {
   flex: 0 0 auto;
-  color: #141a06;
+  color: #091a2c;
   background: var(--accent);
   border-radius: 50%;
   padding: 2px;
@@ -1451,7 +1451,7 @@ tbody tr:hover {
   height: 40px;
   border-radius: 50%;
   background: var(--accent);
-  color: #141a06;
+  color: #091a2c;
   opacity: 0;
   transform: scale(.6);
   transition: opacity .35s, transform .45s var(--ease-spring);
@@ -1479,7 +1479,7 @@ tbody tr:hover {
   left: 8%;
   right: 8%;
   height: 1px;
-  background: repeating-linear-gradient(90deg, #dfff4866 0 8px, transparent 8px 16px);
+  background: repeating-linear-gradient(90deg, #68bdff66 0 8px, transparent 8px 16px);
 }
 
 .step-card {
@@ -1492,7 +1492,7 @@ tbody tr:hover {
 
 .step-card:hover {
   transform: translateY(-8px);
-  border-color: #5c6a2c;
+  border-color: #476b94;
 }
 
 .step-index {
@@ -1511,7 +1511,7 @@ tbody tr:hover {
   margin: 14px 0 20px;
   border-radius: 50%;
   background: #10131a;
-  border: 1px solid #dfff4855;
+  border: 1px solid #68bdff55;
   color: var(--accent);
   transition: transform .5s var(--ease-spring), background .3s, color .3s;
 }
@@ -1519,7 +1519,7 @@ tbody tr:hover {
 .step-card:hover .step-icon {
   transform: scale(1.12);
   background: var(--accent);
-  color: #141a06;
+  color: #091a2c;
 }
 
 .step-card h3 {
@@ -1614,7 +1614,7 @@ tbody tr:hover {
   margin-top: calc(-1 * clamp(60px, 7vw, 100px));
   translate: 0 0;
   padding: clamp(36px, 5vw, 72px);
-  border: 1px solid #4b5a26;
+  border: 1px solid #385f84;
   border-radius: 18px;
   background: #151a12;
 }
@@ -1813,7 +1813,7 @@ tbody tr:hover {
 
 .footer-newsletter > div:focus-within {
   border-color: var(--accent);
-  box-shadow: 0 0 0 4px #dfff4815;
+  box-shadow: 0 0 0 4px #68bdff15;
 }
 
 .footer-newsletter input {
@@ -1829,7 +1829,7 @@ tbody tr:hover {
   place-items: center;
   width: 50px;
   background: var(--accent);
-  color: #141a06;
+  color: #091a2c;
   transition: background .25s;
 }
 
@@ -1867,7 +1867,7 @@ tbody tr:hover {
 }
 
 .footer-social a:hover {
-  color: #141a06;
+  color: #091a2c;
   background: var(--accent);
   border-color: var(--accent);
   transform: translateY(-4px) rotate(-6deg);
@@ -1958,7 +1958,7 @@ tbody tr:hover {
   flex: 0 0 48px;
   height: 48px;
   border-radius: 10px;
-  background: #dfff4812;
+  background: #68bdff12;
   color: var(--accent);
 }
 
@@ -1989,8 +1989,8 @@ tbody tr:hover {
   height: 52px;
   border-radius: 50%;
   background: var(--accent);
-  color: #141a06;
-  box-shadow: 0 0 0 0 #dfff4888;
+  color: #091a2c;
+  box-shadow: 0 0 0 0 #68bdff88;
   animation: pin-ping 2s infinite;
 }
 
@@ -2003,10 +2003,10 @@ tbody tr:hover {
 
 @keyframes pin-ping {
   0% {
-    box-shadow: 0 0 0 0 #dfff4888;
+    box-shadow: 0 0 0 0 #68bdff88;
   }
   80%, 100% {
-    box-shadow: 0 0 0 26px #dfff4800;
+    box-shadow: 0 0 0 26px #68bdff00;
   }
 }
 
@@ -2045,7 +2045,7 @@ tbody tr:hover {
 .contact-form :is(input, select, textarea):focus, .planner input:focus, .profile-form :is(input, select):focus {
   outline: none;
   border-color: var(--accent);
-  box-shadow: 0 0 0 4px #dfff4815;
+  box-shadow: 0 0 0 4px #68bdff15;
 }
 
 .contact-form textarea {
@@ -2139,7 +2139,7 @@ tbody tr:hover {
   height: 40px;
   border-radius: 10px;
   background: var(--accent);
-  color: #141a06;
+  color: #091a2c;
   font-size: 20px;
 }
 
@@ -2172,7 +2172,7 @@ tbody tr:hover {
 }
 
 .station-option:hover {
-  border-color: #6b7a35;
+  border-color: #476b94;
   transform: translateY(-4px);
 }
 
@@ -2252,7 +2252,7 @@ tbody tr:hover {
 .station-option.is-selected .station-check {
   background: var(--accent);
   border-color: var(--accent);
-  color: #141a06;
+  color: #091a2c;
   transform: scale(1.12);
 }
 
@@ -2289,7 +2289,7 @@ tbody tr:hover {
 
 .segmented button[aria-checked="true"] {
   background: var(--accent);
-  color: #141a06;
+  color: #091a2c;
 }
 
 .stepper {
@@ -2317,7 +2317,7 @@ tbody tr:hover {
 
 .stepper button:not(:disabled):hover {
   background: var(--accent);
-  color: #141a06;
+  color: #091a2c;
   transform: scale(1.06);
 }
 
@@ -2335,7 +2335,7 @@ tbody tr:hover {
   position: sticky;
   top: 100px;
   overflow: hidden;
-  border: 1px solid #4b5a26;
+  border: 1px solid #385f84;
   border-radius: 16px;
   background: #151a12;
   box-shadow: 0 30px 70px -30px #000;
@@ -2462,7 +2462,7 @@ tbody tr:hover {
   padding: 30px;
   border: 1px solid var(--edge);
   border-radius: 14px;
-  background: radial-gradient(circle at 50% 40%, #2a3a12, #12151c 65%);
+  background: radial-gradient(circle at 50% 40%, #1b3b5d, #12151c 65%);
   perspective: 900px;
 }
 
@@ -2470,9 +2470,9 @@ tbody tr:hover {
   width: min(330px, 100%);
   padding: 24px;
   border-radius: 20px;
-  border: 1px solid #dfff4877;
+  border: 1px solid #68bdff77;
   background: linear-gradient(155deg, #232b17, #12151c 55%, #1b2230);
-  box-shadow: 0 40px 80px -30px #000, 0 0 50px -10px #dfff4844;
+  box-shadow: 0 40px 80px -30px #000, 0 0 50px -10px #68bdff44;
   text-align: center;
   transform: rotateY(-10deg) rotateX(6deg);
   transition: transform .7s var(--ease);
@@ -2506,10 +2506,10 @@ tbody tr:hover {
   height: 104px;
   margin: 26px auto 16px;
   border-radius: 50%;
-  background: conic-gradient(from 0deg, var(--accent), #5c6a2c, var(--accent));
-  color: #141a06;
+  background: conic-gradient(from 0deg, var(--accent), #476b94, var(--accent));
+  color: #091a2c;
   font: 700 42px/1 var(--display);
-  box-shadow: 0 0 0 6px #12151c, 0 0 0 7px #dfff4866;
+  box-shadow: 0 0 0 6px #12151c, 0 0 0 7px #68bdff66;
 }
 
 .player-name {
@@ -2528,7 +2528,7 @@ tbody tr:hover {
 .player-tags span {
   padding: 4px 10px;
   border-radius: 20px;
-  background: #dfff4818;
+  background: #68bdff18;
   color: var(--accent);
   font-size: 12px;
   font-weight: 750;

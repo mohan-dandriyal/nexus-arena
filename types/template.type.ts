@@ -45,7 +45,6 @@ export const GearData = templateData.Gear.variants.NexusArenaGear1;
 export const CommunityData = templateData.Community.variants.NexusArenaCommunity1;
 export const ContactPageData = templateData.ContactPage.variants.NexusArenaContactPage1;
 export const JoinData = templateData.Join.variants.NexusArenaJoin1;
-export const ArcadeData = templateData.Arcade.variants.NexusArenaArcade1;
 
 /* ---------- Types ---------- */
 export type SiteDataType = typeof SiteData;

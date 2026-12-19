@@ -1,39 +1,33 @@
 import Link from "next/link";
 import { ArrowUpRight, Clock3, Mail, MapPin, Phone } from "lucide-react";
-import { ContactInfo, ContactPageData } from "@/types/template.type";
-import EditorialSection from "../shared/EditorialSection";
-import EditorialActions from "../shared/EditorialActions";
-import Icon from "@/components/ui/Icon";
+import { ContactInfo } from "@/types/template.type";
 import ContactForm from "./ContactForm";
 
-export default function ContactSection() {
-  const { cardsLabel, cards, panel, editorial } = ContactPageData;
-  return <>
-    <section className="subsection three-grid" aria-label={cardsLabel}>
-      {cards.map(card => <div key={card.title} className="info-card"><Icon name={card.icon} size={24}/><h2>{card.title}</h2><p>{card.copy}</p><Link className="text-link" href={card.action.href}>{card.action.label} <ArrowUpRight size={16}/></Link></div>)}
-    </section>
+const firstVisit = [
+  ["Pick your station", "Grab a performance PC, a private console lounge for the group, or a sim racing rig.", "/about"],
+  ["Book or walk in", "Walk-ins are welcome when seats are free. Book ahead for evenings, weekends and groups.", "/join"],
+  ["Check the house rules", "Age rules, food at the desk, bringing your own gear and how payment works.", "/faq"],
+] as const;
 
-    <section className="subsection contact-layout" aria-label={panel.title}>
-      <div className="contact-panel" data-reveal>
-        <span className="eyebrow eyebrow-line">{panel.kicker}</span>
-        <h2 className="inner-heading">{panel.title}</h2>
-        <ul className="contact-list">
-          <li><span><MapPin size={20}/></span><div><strong>{panel.addressLabel}</strong>{ContactInfo.address}</div></li>
-          <li><span><Phone size={20}/></span><div><strong>{panel.phoneLabel}</strong>{ContactInfo.phone}</div></li>
-          <li><span><Mail size={20}/></span><div><strong>{panel.emailLabel}</strong>{ContactInfo.email}</div></li>
+export default function ContactSection() {
+  const { address, phone, email, hours } = ContactInfo;
+  return <>
+    <section className="subsection three-grid" aria-label="First visit checklist">
+      {firstVisit.map(([title, copy, href]) => <article key={title} className="info-card"><h3>{title}</h3><p>{copy}</p><Link className="text-link" href={href}>Find out more <ArrowUpRight size={16}/><span className="sr-only">: {title}</span></Link></article>)}
+    </section>
+    <section className="subsection contact-layout" aria-label="Visit and contact the cafe">
+      <div className="info-card contact-details">
+        <h2>Find the cafe</h2>
+        <ul className="nx-contact-list">
+          <li><MapPin size={20}/><span>{address}</span></li>
+          <li><Phone size={20}/><a href={`tel:${phone.replace(/[^+\d]/g, "")}`}>{phone}</a></li>
+          <li><Mail size={20}/><a href={`mailto:${email}`}>{email}</a></li>
         </ul>
-        <div className="hours-table">
-          <h3><Clock3 size={18}/> {panel.hoursTitle}</h3>
-          <dl>{ContactInfo.hours.map(row => <div key={row.days}><dt>{row.days}</dt><dd>{row.time}</dd></div>)}</dl>
-        </div>
-        <div className="map-card" aria-hidden="true"><span className="map-pin"><MapPin size={22}/></span><span className="map-label">{panel.mapLabel}</span></div>
+        <h3><Clock3 size={20}/> Opening hours</h3>
+        <dl className="contact-hours">{hours.map(({ days, time }) => <div key={days}><dt>{days}</dt><dd>{time}</dd></div>)}</dl>
+        <div className="flex flex-wrap gap-3"><Link className="button button-outline" href="/private-events">Party packages</Link><Link className="button button-outline" href="/join">Book a station</Link></div>
       </div>
       <ContactForm/>
     </section>
-
-    <EditorialSection className="subsection" art={editorial.art} alt={editorial.alt} kicker={editorial.kicker} title={editorial.title}>
-      <p>{editorial.copy}</p>
-      <EditorialActions actions={editorial.actions}/>
-    </EditorialSection>
   </>;
 }

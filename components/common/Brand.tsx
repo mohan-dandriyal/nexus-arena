@@ -1,24 +1,9 @@
-import Image from "next/image";
 import Link from "next/link";
-import { SiteData } from "@/types/template.type";
+import { MoveUpRight } from "lucide-react";
 
-type BrandProps = {
-  /** header: sized for the sticky nav bar. footer: a little larger. */
-  variant?: "header" | "footer";
-};
-
-const sizes = { header: "190px", footer: "240px" };
-
-export default function Brand({ variant = "header" }: BrandProps) {
-  const { homeLabel, logo } = SiteData.brand;
-  return <Link href="/" aria-label={homeLabel} className={`brand brand-${variant}`}>
-    <Image
-      src={logo.src}
-      alt=""
-      width={logo.width}
-      height={logo.height}
-      sizes={sizes[variant]}
-      preload={variant === "header"}
-      className="brand-logo"/>
+export default function Brand({ variant = "header" }: { variant?: "header" | "footer" }) {
+  return <Link className={`brand venue-brand venue-brand-${variant}`} href="/" aria-label="Nexus Arena home">
+    <span className="venue-brand-mark"><MoveUpRight size={24} strokeWidth={3}/></span>
+    <span>NEXUS <small>ARENA</small></span>
   </Link>;
 }

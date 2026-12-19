@@ -21,7 +21,7 @@ export default function Page() {
       <Link href={highlightAction.href} className="button button-primary">{highlightAction.label} <ArrowUpRight size={16}/></Link>
     </div>
     <StepsSection/>
-    <ReservationSection/>
+    <div id="reservation"><ReservationSection/></div>
     <JoinSection/>
     <section className="subsection" aria-label={perksLabel}>
       <div className="perk-grid">{perks.map(({ icon, title, copy }) => <div key={title} className="info-card perk-card"><Icon name={icon} size={26}/><h3>{title}</h3><p>{copy}</p></div>)}</div>

@@ -1,16 +1,19 @@
 import PageBanner from "@/components/sections/shared/PageBanner";
-import StatsBand from "@/components/sections/shared/StatsBand";
-import GallerySection from "@/components/sections/shared/GallerySection";
-import WhyChoose from "@/components/sections/home/WhyChoose";
-import ServicesSection from "@/components/sections/home/ServicesSection";
 import VenueSections from "@/components/sections/about/VenueSections";
+import CafeMenu from "@/components/sections/about/CafeMenu";
+import { AboutIntro, AboutStats, AboutTeam, AboutWhoWeAre } from "@/components/sections/about/AboutSections";
 import { pageMetadata } from "@/types/template.type";
 
 export const metadata = pageMetadata("about");
 
-export default function Page() {
-  return <div className="shell inner-page">
+export default function AboutPage() {
+  return <div className="shell inner-page about-page">
     <PageBanner page="about"/>
-    <StatsBand className="subsection"/><VenueSections/><WhyChoose className="subsection"/><ServicesSection className="subsection"/><GallerySection className="subsection"/>
+    <AboutIntro/>
+    <AboutStats/>
+    <AboutWhoWeAre/>
+    <AboutTeam/>
+    {/* <VenueSections/> */}
+    {/* <CafeMenu/> */}
   </div>;
 }

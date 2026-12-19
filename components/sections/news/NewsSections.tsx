@@ -1,22 +1,29 @@
 import Image from "next/image";
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
-import { articles, ArticlesData } from "@/types/template.type";
+import { articles } from "@/types/template.type";
 import type { Article } from "@/types/template.type";
 import PageIntro from "../shared/PageIntro";
-import PlayGuide from "../shared/PlayGuide";
 
 export function NewsGrid({ exclude }: { exclude?: string }) {
-  return <section className="subsection three-grid" aria-label={ArticlesData.ariaLabel}>{articles.filter(article => article.slug !== exclude).map(article => <Link key={article.slug} className="game-card story-card" href={`/news/${article.slug}`}>
-    <div className="game-cover"><Image src={`/art/${article.art}.webp`} alt="" fill quality={92} sizes="(max-width: 690px) calc(100vw - 32px), (max-width: 1444px) 31vw, 435px"/></div>
-    <div className="game-meta"><div><span>{article.category}</span><h3>{article.title}</h3><p>{article.description}</p></div><span className="card-arrow"><ArrowUpRight size={18}/></span></div>
+  const posts=articles.filter(article=>article.slug!==exclude);
+  return <section className={`subsection club-editorial-grid ${exclude ? "club-editorial-related" : ""}`} aria-label="Blog posts">{posts.map(article=><Link className="club-editorial-card" href={`/blog/${article.slug}`} key={article.slug}>
+    <div className="club-blog-photo"><Image src={`/art/${article.art}.webp`} fill alt="" quality={92} sizes="(max-width: 720px) 94vw, 48vw"/></div>
+    <div className="club-editorial-copy"><p className="club-kicker">{article.category}</p><h2>{article.title}</h2><p>{article.description}</p><span className="club-text-link">Read article <ArrowUpRight size={17}/></span></div>
   </Link>)}</section>;
 }
 
 export function ArticleSection({ article }: { article: Article }) {
-  return <><PageIntro label={article.category} title={article.title} description={article.description} art={article.art} back={ArticlesData.back}/>
-    <article className="subsection prose-panel">{article.paragraphs.map(paragraph => <p key={paragraph}>{paragraph}</p>)}</article>
-    <PlayGuide guide="news"/>
-    <h2 className="inner-heading mt-10">{ArticlesData.moreTitle}</h2><NewsGrid exclude={article.slug}/>
+  return <>
+    <PageIntro label={article.category} title={article.title} description={article.description} art={article.art} back={{ href:"/blog", label:"Blog" }}/>
+    <div className="subsection club-article-layout">
+      <article className="club-article-body">{article.paragraphs.map(paragraph=><p key={paragraph}>{paragraph}</p>)}</article>
+      <aside className="club-article-aside"><p className="club-kicker">Related</p><h2>Plan your next game night.</h2>
+        <Link className="club-text-link" href="/games">Game library <ArrowUpRight size={16}/></Link>
+        <Link className="club-text-link" href="/esports/tournaments">Tournaments <ArrowUpRight size={16}/></Link>
+        <Link className="club-text-link" href="/join">Session planner <ArrowUpRight size={16}/></Link>
+      </aside>
+    </div>
+    <h2 className="inner-heading subsection">More from the Blog</h2><NewsGrid exclude={article.slug}/>
   </>;
 }
