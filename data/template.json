@@ -12,7 +12,7 @@
       "brand": {
         "homeLabel": "Nexus Arena home",
         "logo": {
-          "src": "/art/logo.png",
+          "src": "/art/logo.webp",
           "alt": "Nexus Arena",
           "width": 2172,
           "height": 724
