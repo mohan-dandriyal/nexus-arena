@@ -47,6 +47,7 @@ export const GearData = templateData.Gear.variants.NexusArenaGear1;
 export const CommunityData = templateData.Community.variants.NexusArenaCommunity1;
 export const ContactPageData = templateData.ContactPage.variants.NexusArenaContactPage1;
 export const JoinData = templateData.Join.variants.NexusArenaJoin1;
+export const CafeMenuData = templateData.CafeMenu.variants.NexusArenaCafeMenu1;
 
 /* ---------- Types ---------- */
 export type SiteDataType = typeof SiteData;
@@ -84,6 +85,9 @@ export type Event = (typeof EventsData.items)[number];
 export type Team = (typeof TeamsData.items)[number];
 export type Article = (typeof ArticlesData.items)[number];
 export type Station = (typeof JoinData.stations)[number];
+export type MenuCategory = (typeof CafeMenuData.categories)[number];
+export type MenuItem = MenuCategory["items"][number];
+export type MenuCombo = (typeof CafeMenuData.combos.items)[number];
 export type NavItem = HeaderDataType["nav"][number];
 export type NavChild = NavItem["children"][number];
 export type SiteLink = HeaderDataType["cta"];

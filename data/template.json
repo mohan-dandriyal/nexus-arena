@@ -49,6 +49,11 @@
               ]
             },
             {
+              "title": "Menu",
+              "href": "/menu",
+              "children": []
+            },
+            {
               "title": "Games",
               "href": "/games",
               "children": [
@@ -101,11 +106,6 @@
                   "href": "/rentals"
                 }
               ]
-            },
-            {
-              "title": "Gallery",
-              "href": "/gallery",
-              "children": []
             },
             {
               "title": "Blog",
@@ -162,6 +162,10 @@
                 {
                   "label": "Our cafe",
                   "href": "/about"
+                },
+                {
+                  "label": "Cafe menu",
+                  "href": "/menu"
                 },
                 {
                   "label": "Gallery",
@@ -631,6 +635,14 @@
                 {
                   "key": "Gallery",
                   "component": "NexusArenaGallery1"
+                }
+              ]
+            },
+            "cafe-menu": {
+              "components": [
+                {
+                  "key": "CafeMenu",
+                  "component": "NexusArenaCafeMenu1"
                 }
               ]
             }
@@ -3398,6 +3410,325 @@
                   "description": "Take a look around our PC zone, console lounges, sim racing bay and tournament nights before your first visit.",
                   "art": "cafe-venue"
                 }
+              }
+            }
+          }
+        },
+        "CafeMenu": {
+          "variants": {
+            "NexusArenaCafeMenu1": {
+              "metadata": {
+                "title": "Cafe Menu",
+                "description": "Snacks, burgers, pizza, drinks, desserts and gaming combos at the Nexus Arena cafe."
+              },
+              "currency": "$",
+              "banner": {
+                "label": "Cafe Menu",
+                "title": "Fuel up. Play on.",
+                "description": "Hot food, cold drinks and something sweet, served at the cafe bar or brought to your station.",
+                "art": "menu-banner"
+              },
+              "browser": {
+                "title": "Pick your power-up",
+                "intro": "Everything is made to order. Choose a category to narrow it down.",
+                "filterLabel": "Filter the menu by category",
+                "all": "All",
+                "countLabel": "items shown",
+                "note": "Food allergies? Tell the crew at the cafe bar before you order."
+              },
+              "categories": [
+                {
+                  "id": "snacks",
+                  "title": "Snacks",
+                  "icon": "Popcorn",
+                  "items": [
+                    {
+                      "id": "loaded-fries",
+                      "name": "Loaded fries",
+                      "price": 7,
+                      "description": "Crispy fries with bacon, melted cheese and garlic mayo.",
+                      "alt": "Fries topped with bacon, cheese and sauce in a black bowl",
+                      "tag": "Popular"
+                    },
+                    {
+                      "id": "nachos",
+                      "name": "Nachos to share",
+                      "price": 8,
+                      "description": "Tortilla chips piled with beef, warm cheese sauce and jalapeños.",
+                      "alt": "Nachos with cheese and jalapeños in a paper-lined basket",
+                      "tag": ""
+                    },
+                    {
+                      "id": "chicken-wings",
+                      "name": "Chicken wings (8)",
+                      "price": 9,
+                      "description": "Sticky glazed wings finished with chili flakes.",
+                      "alt": "Glazed chicken wings with red chilies on a dark board",
+                      "tag": "Spicy"
+                    },
+                    {
+                      "id": "onion-rings",
+                      "name": "Onion rings",
+                      "price": 6,
+                      "description": "Thick-cut onion in a golden, crunchy crumb.",
+                      "alt": "Golden onion rings in a wire basket",
+                      "tag": "Veggie"
+                    }
+                  ]
+                },
+                {
+                  "id": "burgers",
+                  "title": "Burgers",
+                  "icon": "Hamburger",
+                  "items": [
+                    {
+                      "id": "classic-burger",
+                      "name": "Classic cheeseburger",
+                      "price": 9.5,
+                      "description": "Beef patty, cheddar, tomato, red onion and lettuce.",
+                      "alt": "Cheeseburger with tomato, red onion and lettuce",
+                      "tag": "Popular"
+                    },
+                    {
+                      "id": "bacon-burger",
+                      "name": "Bacon stack",
+                      "price": 11.5,
+                      "description": "Beef patty, crispy bacon, cheese sauce and lettuce.",
+                      "alt": "Burger with crispy bacon and cheese sauce",
+                      "tag": ""
+                    },
+                    {
+                      "id": "chicken-burger",
+                      "name": "Crispy chicken burger",
+                      "price": 10.5,
+                      "description": "Crunchy fried chicken, slaw and mayo in a soft bun.",
+                      "alt": "Fried chicken burger with slaw and mayo",
+                      "tag": ""
+                    },
+                    {
+                      "id": "veggie-burger",
+                      "name": "Green crunch burger",
+                      "price": 10,
+                      "description": "Crumbed veggie patty, cucumber and creamy sauce in a seeded bun.",
+                      "alt": "Veggie burger with greens in a seeded bun",
+                      "tag": "Veggie"
+                    }
+                  ]
+                },
+                {
+                  "id": "pizza",
+                  "title": "Pizza",
+                  "icon": "Pizza",
+                  "items": [
+                    {
+                      "id": "margherita",
+                      "name": "Margherita",
+                      "price": 12,
+                      "description": "Tomato, mozzarella, cherry tomatoes and fresh basil.",
+                      "alt": "Margherita pizza with cherry tomatoes and basil",
+                      "tag": "Veggie"
+                    },
+                    {
+                      "id": "pepperoni",
+                      "name": "Pepperoni",
+                      "price": 13.5,
+                      "description": "Tomato, mozzarella and plenty of pepperoni.",
+                      "alt": "Pepperoni pizza on a round wooden board",
+                      "tag": "Popular"
+                    },
+                    {
+                      "id": "four-cheese",
+                      "name": "Four cheese",
+                      "price": 13,
+                      "description": "Four melted cheeses on a crisp, golden base.",
+                      "alt": "Golden cheese pizza cut into slices",
+                      "tag": "Veggie"
+                    },
+                    {
+                      "id": "garden-pizza",
+                      "name": "Garden pizza",
+                      "price": 13,
+                      "description": "Peppers, olives, tomato and two kinds of cheese.",
+                      "alt": "Pizza with peppers, olives and melted cheese",
+                      "tag": "Veggie"
+                    }
+                  ]
+                },
+                {
+                  "id": "beverages",
+                  "title": "Beverages",
+                  "icon": "CupSoda",
+                  "items": [
+                    {
+                      "id": "iced-latte",
+                      "name": "Iced latte",
+                      "price": 5,
+                      "description": "Double espresso poured over cold milk and ice.",
+                      "alt": "Milk being poured into a glass of iced coffee",
+                      "tag": ""
+                    },
+                    {
+                      "id": "blue-lagoon",
+                      "name": "Blue lagoon cooler",
+                      "price": 5.5,
+                      "description": "Alcohol-free blue citrus soda with lemon and mint.",
+                      "alt": "Bright blue drink with lemon, mint and a straw",
+                      "tag": "Popular"
+                    },
+                    {
+                      "id": "cookie-shake",
+                      "name": "Cookies & cream shake",
+                      "price": 6,
+                      "description": "Thick chocolate shake with whipped cream and a cookie.",
+                      "alt": "Chocolate milkshake with whipped cream and a cookie",
+                      "tag": ""
+                    },
+                    {
+                      "id": "orange-cold-brew",
+                      "name": "Orange cold brew",
+                      "price": 5.5,
+                      "description": "Slow-steeped coffee over ice with a slice of orange.",
+                      "alt": "Iced cold brew topped with a dried orange slice",
+                      "tag": ""
+                    }
+                  ]
+                },
+                {
+                  "id": "desserts",
+                  "title": "Desserts",
+                  "icon": "CakeSlice",
+                  "items": [
+                    {
+                      "id": "brownies",
+                      "name": "Fudge brownies",
+                      "price": 5,
+                      "description": "Three dark chocolate brownies with a soft, fudgy middle.",
+                      "alt": "Three chocolate brownies in a row",
+                      "tag": "Popular"
+                    },
+                    {
+                      "id": "berry-cheesecake",
+                      "name": "Berry cheesecake",
+                      "price": 6.5,
+                      "description": "A creamy slice topped with fresh berries.",
+                      "alt": "Cheesecake topped with berries on a white stand",
+                      "tag": ""
+                    },
+                    {
+                      "id": "raspberry-donut",
+                      "name": "Raspberry donut",
+                      "price": 4,
+                      "description": "Chocolate-glazed donut topped with raspberries.",
+                      "alt": "Chocolate donut topped with raspberries",
+                      "tag": ""
+                    },
+                    {
+                      "id": "chocolate-cupcake",
+                      "name": "Chocolate cupcake",
+                      "price": 4.5,
+                      "description": "Dark chocolate sponge with whipped chocolate frosting.",
+                      "alt": "Chocolate cupcake with frosting on a dark plate",
+                      "tag": ""
+                    }
+                  ]
+                }
+              ],
+              "combos": {
+                "title": "Gaming combos",
+                "intro": "One price for the whole loadout. Order at the cafe bar and keep your seat.",
+                "saveLabel": "Save",
+                "separateLabel": "Bought separately",
+                "includesLabel": "Includes",
+                "items": [
+                  {
+                    "id": "combo-squad",
+                    "name": "Full Squad",
+                    "serves": "Feeds 4",
+                    "price": 30,
+                    "description": "Two pizzas in the middle of the desk and a cold drink each. Made for team nights.",
+                    "alt": "Two pizzas side by side on a dark wooden table",
+                    "includes": [
+                      {
+                        "name": "Pepperoni",
+                        "price": 13.5
+                      },
+                      {
+                        "name": "Garden pizza",
+                        "price": 13
+                      },
+                      {
+                        "name": "4 soft drinks",
+                        "price": 10
+                      }
+                    ]
+                  },
+                  {
+                    "id": "combo-solo",
+                    "name": "Solo Queue",
+                    "serves": "For 1",
+                    "price": 13,
+                    "description": "The quick refill between matches.",
+                    "alt": "Cheeseburger, fries and an iced cola",
+                    "includes": [
+                      {
+                        "name": "Classic cheeseburger",
+                        "price": 9.5
+                      },
+                      {
+                        "name": "Fries",
+                        "price": 4
+                      },
+                      {
+                        "name": "Soft drink",
+                        "price": 2.5
+                      }
+                    ]
+                  },
+                  {
+                    "id": "combo-ranked",
+                    "name": "Ranked Grind",
+                    "serves": "For 1",
+                    "price": 18,
+                    "description": "A bigger plate for a long climb.",
+                    "alt": "Cheeseburger with fries, chicken bites and ketchup",
+                    "includes": [
+                      {
+                        "name": "Classic cheeseburger",
+                        "price": 9.5
+                      },
+                      {
+                        "name": "Chicken bites",
+                        "price": 6
+                      },
+                      {
+                        "name": "Fries",
+                        "price": 4
+                      },
+                      {
+                        "name": "Soft drink",
+                        "price": 2.5
+                      }
+                    ]
+                  },
+                  {
+                    "id": "combo-late-night",
+                    "name": "Late-Night Save",
+                    "serves": "For 1",
+                    "price": 9.5,
+                    "description": "Coffee and cake for the last session.",
+                    "alt": "Iced coffee and a slice of cake on a dark table",
+                    "includes": [
+                      {
+                        "name": "Iced latte",
+                        "price": 5
+                      },
+                      {
+                        "name": "Cheesecake slice",
+                        "price": 6.5
+                      }
+                    ]
+                  }
+                ]
               }
             }
           }

@@ -60,3 +60,33 @@ Gaming and venue images are illustrative stock photographs under the [Pexels lic
 - `rental-gear.webp` [Photo source](https://www.pexels.com/photo/gaming-setups-with-modern-equipment-18966440/)
 - `game-library.webp` [Photo source](https://www.pexels.com/photo/man-playing-pc-game-in-tournament-19012061/)
 - `blog-floor.webp` [Photo source](https://www.pexels.com/photo/gamer-playing-video-game-on-desktop-setup-28993052/)
+
+## Cafe menu photography
+
+Food images in `public/menu` are illustrative stock photographs under the [Pexels license](https://www.pexels.com/license/).
+
+- `loaded-fries.webp` [Photo source](https://www.pexels.com/photo/20535803/)
+- `nachos.webp` [Photo source](https://www.pexels.com/photo/12557598/)
+- `chicken-wings.webp` [Photo source](https://www.pexels.com/photo/7230625/)
+- `onion-rings.webp` [Photo source](https://www.pexels.com/photo/40646651/)
+- `classic-burger.webp` [Photo source](https://www.pexels.com/photo/19247575/)
+- `bacon-burger.webp` [Photo source](https://www.pexels.com/photo/18713424/)
+- `chicken-burger.webp` [Photo source](https://www.pexels.com/photo/17121731/)
+- `veggie-burger.webp` [Photo source](https://www.pexels.com/photo/37881956/)
+- `margherita.webp` [Photo source](https://www.pexels.com/photo/35017345/)
+- `pepperoni.webp` [Photo source](https://www.pexels.com/photo/37417637/)
+- `four-cheese.webp` [Photo source](https://www.pexels.com/photo/17849431/)
+- `garden-pizza.webp` [Photo source](https://www.pexels.com/photo/6493561/)
+- `iced-latte.webp` [Photo source](https://www.pexels.com/photo/10540639/)
+- `blue-lagoon.webp` [Photo source](https://www.pexels.com/photo/10986583/)
+- `cookie-shake.webp` [Photo source](https://www.pexels.com/photo/16825489/)
+- `orange-cold-brew.webp` [Photo source](https://www.pexels.com/photo/26951885/)
+- `brownies.webp` [Photo source](https://www.pexels.com/photo/28159490/)
+- `berry-cheesecake.webp` [Photo source](https://www.pexels.com/photo/10510745/)
+- `raspberry-donut.webp` [Photo source](https://www.pexels.com/photo/7440389/)
+- `chocolate-cupcake.webp` [Photo source](https://www.pexels.com/photo/1028714/)
+- `combo-solo.webp` [Photo source](https://www.pexels.com/photo/18713427/)
+- `combo-ranked.webp` [Photo source](https://www.pexels.com/photo/19247574/)
+- `combo-squad.webp` [Photo source](https://www.pexels.com/photo/6493572/)
+- `combo-late-night.webp` [Photo source](https://www.pexels.com/photo/26560593/)
+- `public/art/menu-banner.webp` [Photo source](https://www.pexels.com/photo/6493572/)

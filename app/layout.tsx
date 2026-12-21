@@ -10,6 +10,7 @@ import "./motion.css";
 import "./club.css";
 import "./effects.css";
 import "./gallery.css";
+import "./testimonials.css";
 
 const orbitron = Orbitron({ subsets: ["latin"], variable: "--font-orbitron" });
 const oxanium = Oxanium({ subsets: ["latin"], variable: "--font-oxanium" });

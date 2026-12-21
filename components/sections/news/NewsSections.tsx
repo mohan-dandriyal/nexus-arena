@@ -8,7 +8,10 @@ import { InnerContent } from "@/types/template.type";
 
 const content = InnerContent.NewsSections;
 
-/** With `exclude` it lists the other articles; without it, the blog page list, which leaves out the first article. */
+/**
+ * With `exclude` it lists the other articles; without it, the blog page list,
+ * which leaves out the first article.
+ */
 export function NewsGrid({ exclude }: { exclude?: string }) {
   const posts = exclude
     ? articles.filter(article => article.slug !== exclude)
@@ -48,7 +51,13 @@ export function NewsGrid({ exclude }: { exclude?: string }) {
   );
 }
 
-function ArticlePhoto({ image, sizes }: { image: Article["images"][number]; sizes: string }) {
+function ArticlePhoto({
+  image,
+  sizes,
+}: {
+  image: Article["images"][number];
+  sizes: string;
+}) {
   return (
     <figure className="post-figure">
       <div className="club-blog-photo">
@@ -69,7 +78,10 @@ const sectionId = (index: number) => `part-${index + 1}`;
 
 export function ArticleSection({ article }: { article: Article }) {
   const [wide, ...pair] = article.images;
-  const words = article.sections.flatMap(({ paragraphs }) => paragraphs).join(" ").split(/\s+/).length;
+  const words = article.sections
+    .flatMap(({ paragraphs }) => paragraphs)
+    .join(" ")
+    .split(/\s+/).length;
   const minutes = Math.max(1, Math.round(words / 200));
 
   return (
