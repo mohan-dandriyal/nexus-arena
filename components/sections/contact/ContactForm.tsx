@@ -17,16 +17,13 @@ export default function ContactForm() {
     setSent(true);
   }
 
-  return <form className="info-card contact-form" onSubmit={submit} data-reveal>
-    <span className="eyebrow eyebrow-line">{form.kicker}</span>
-    <h2>{form.title}</h2>
-    <div className="form-row">
-      <label>{form.name.label}<input name="name" required autoComplete="name" placeholder={form.name.placeholder}/></label>
-      <label>{form.email.label}<input name="email" type="email" required autoComplete="email" placeholder={form.email.placeholder}/></label>
-    </div>
-    <label>{form.topic.label}<select name="topic" defaultValue={form.topic.options[0]}>{form.topic.options.map(option => <option key={option}>{option}</option>)}</select></label>
-    <label>{form.message.label}<textarea name="message" required rows={5} placeholder={form.message.placeholder}/></label>
+  return <form className="ct-panel ct-form" onSubmit={submit} aria-label={form.title}>
+    <input name="name" required autoComplete="name" aria-label={form.name.label} placeholder={form.name.placeholder}/>
+    <input name="email" type="email" required autoComplete="email" aria-label={form.email.label} placeholder={form.email.placeholder}/>
+    <input name="phone" type="tel" autoComplete="tel" aria-label={form.phone.label} placeholder={form.phone.placeholder}/>
+    <input name="subject" required aria-label={form.subject.label} placeholder={form.subject.placeholder}/>
+    <textarea name="message" required rows={7} aria-label={form.message.label} placeholder={form.message.placeholder}/>
     <button className="button button-primary" type="submit">{form.submit} <Send size={16}/></button>
-    {sent && <p className="form-status" role="status"><Check size={18}/> {form.success}</p>}
+    {sent && <p className="ct-status" role="status"><Check size={18}/> {form.success}</p>}
   </form>;
 }

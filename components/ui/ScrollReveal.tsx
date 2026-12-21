@@ -5,10 +5,10 @@ import { usePathname } from "next/navigation";
 
 /** Elements that fade/slide in as they scroll into view. Keep in sync with the `.reveal-on` rules in motion.css. */
 export const revealSelector = [
-  "[data-reveal]", ".section-heading", ".experience-card", ".game-card", ".info-card", ".editorial-section",
-  ".cafe-event", ".event-queue", ".story-panel", ".faq-list details", ".help-image", ".stat-item", ".service-card",
-  ".price-card", ".gallery-item", ".why-item", ".step-card", ".page-intro", ".table-wrap", ".inner-heading",
-  ".about-media", ".about-copy", ".footer-cta", ".footer-grid > div", ".cafe-visit-inner > div", ".station-option",
+  "[data-reveal]", ".section-heading", ".game-card", ".info-card", ".editorial-section",
+  ".story-panel", ".faq-list details", ".help-image", ".stat-item", ".service-card",
+  ".price-card", ".gallery-item", ".why-item", ".step-card", ".table-wrap", ".inner-heading",
+  ".about-media", ".about-copy", ".cafe-visit-inner > div", ".station-option",
 ].join(",");
 
 const isHydrated = (el: Element) => Object.keys(el).some(key => key.startsWith("__reactFiber$"));

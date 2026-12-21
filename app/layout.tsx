@@ -8,6 +8,8 @@ import { SiteData, UiData } from "@/types/template.type";
 import "./globals.css";
 import "./motion.css";
 import "./club.css";
+import "./effects.css";
+import "./gallery.css";
 
 const orbitron = Orbitron({ subsets: ["latin"], variable: "--font-orbitron" });
 const oxanium = Oxanium({ subsets: ["latin"], variable: "--font-oxanium" });

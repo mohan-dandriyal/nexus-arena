@@ -1,4 +1,5 @@
 import PageBanner from "@/components/sections/shared/PageBanner";
+import VenueSections from "@/components/sections/about/VenueSections";
 import { AboutIntro, AboutStats, AboutTeam, AboutWhoWeAre } from "@/components/sections/about/AboutSections";
 import { pageMetadata } from "@/types/template.type";
 
@@ -10,8 +11,8 @@ export default function AboutPage() {
     <AboutIntro/>
     <AboutStats/>
     <AboutWhoWeAre/>
+    <VenueSections/>
     <AboutTeam/>
-    {/* <VenueSections/> */}
     {/* <CafeMenu/> */}
   </div>;
 }

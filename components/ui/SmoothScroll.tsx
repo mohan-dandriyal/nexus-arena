@@ -13,6 +13,12 @@ export function smoothScrollTo(target: number | string | HTMLElement) {
   else if (typeof target === "number") window.scrollTo({ top: target, behavior: "smooth" });
 }
 
+/** Hold the page still while a popup is open. */
+export function lockScroll(locked: boolean) {
+  if (locked) instance?.stop();
+  else instance?.start();
+}
+
 /** Site-wide inertia scrolling. Skipped for visitors who prefer reduced motion. */
 export default function SmoothScroll() {
   const pathname = usePathname();

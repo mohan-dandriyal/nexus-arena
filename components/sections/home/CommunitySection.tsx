@@ -14,11 +14,11 @@ const stats = [
 
 export default function CommunitySection() {
   return <section className="nx-community" aria-labelledby="community-title">
-    <Image className="nx-community-bg" src="/art/club-event.webp" alt="" fill quality={92} sizes="100vw"/>
+    <Image className="nx-community-bg" src="/art/arena-hero.webp" alt="" fill quality={92} sizes="100vw"/>
     <div className="shell">
     <div className="nx-community-layout">
       <div className="nx-community-photo" data-reveal>
-        <Image src="/art/club-pc.webp" alt="Players celebrating at their gaming stations" fill quality={92} sizes="(max-width: 860px) 92vw, 40vw"/>
+        <Image src="/art/contact-floor.webp" alt="Players gaming side by side at an esports event" fill quality={92} sizes="(max-width: 860px) 92vw, 40vw"/>
       </div>
       <div className="nx-community-copy" data-reveal>
         <h2 id="community-title">About our gaming community</h2>

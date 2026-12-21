@@ -14,7 +14,7 @@ type NavLink = { title: string; href: string };
 type NavItem = NavLink & { children?: readonly NavLink[] };
 
 const focusRing =
-  "focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#68bdff]";
+  "focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#04d3f7]";
 
 // Light running along the border: each layer is shorter and brighter than the
 // last, and all share the same front edge, which gives a fading tail.
@@ -48,9 +48,9 @@ function BorderLine({ notchWidth, slope, className }: BorderLineProps) {
         fill="none"
         className="absolute left-1/2 top-0 max-w-none -translate-x-1/2"
       >
-        <path d={`M${left} 0V.5${notch}V0Z`} fill="#000000" />
-        <path d={line} stroke="#315d88" strokeWidth="1.25" />
-        <g className="motion-reduce:hidden" stroke="#68bdff" strokeLinejoin="round">
+        <path d={`M${left} 0V.5${notch}V0Z`} fill="#0a0d12" />
+        <path d={line} stroke="#0e6a7c" strokeWidth="1.25" />
+        <g className="motion-reduce:hidden" stroke="#04d3f7" strokeLinejoin="round">
           {LIGHT_LAYERS.map(({ length, width, opacity }) => (
             <path
               key={length}
@@ -82,6 +82,8 @@ export default function Header() {
   const close = () => {
     setOpenPath(null);
     setOpenSubmenu(null);
+    // Desktop dropdowns stay open while focused, so release the clicked link.
+    if (document.activeElement instanceof HTMLElement) document.activeElement.blur();
   };
 
   // First half of the nav sits left of the logo, second half right of it.
@@ -95,7 +97,7 @@ export default function Header() {
   return (
     <header className="absolute inset-x-0 top-0 z-50 text-white [font-family:var(--font-orbitron)]">
       {/* Top bar */}
-      <div className="relative h-[57px] border-t border-[#315d88] bg-[#000000]">
+      <div className="relative h-[57px] border-t border-[#0e6a7c] bg-[#0a0d12]">
         <div className="shell flex h-full items-center justify-end">
           <button
             className={`inline-flex cursor-pointer p-2 text-white xl:hidden ${focusRing}`}
@@ -125,7 +127,7 @@ export default function Header() {
       <nav
         id="main-menu"
         aria-label={content.navigation}
-        className={`grid transition-[grid-template-rows,opacity,visibility] duration-300 ease-out motion-reduce:transition-none ${open ? "visible grid-rows-[1fr] opacity-100" : "invisible grid-rows-[0fr] opacity-0"} border-b border-[#315d88] bg-[#000000] xl:visible xl:block xl:border-b-0 xl:opacity-100 xl:transition-none xl:bg-transparent xl:bg-[linear-gradient(rgba(0,0,0,0.65),transparent)]`}
+        className={`grid transition-[grid-template-rows,opacity,visibility] duration-300 ease-out motion-reduce:transition-none ${open ? "visible grid-rows-[1fr] opacity-100" : "invisible grid-rows-[0fr] opacity-0"} border-b border-[#0e6a7c] bg-[#0a0d12] xl:visible xl:block xl:border-b-0 xl:opacity-100 xl:transition-none xl:bg-transparent xl:bg-[linear-gradient(rgba(10,13,18,0.75),transparent)]`}
       >
         {/* Clips the menu while it slides, scrolls when it is taller than the screen */}
         <div className="max-h-[calc(100dvh-57px)] min-h-0 overflow-y-auto overscroll-contain xl:max-h-none xl:overflow-visible">
@@ -136,24 +138,25 @@ export default function Header() {
                 key={index}
               >
                 {group.map((item, itemIndex) => {
-                  const active = isActive(item.href);
-                  const alignRight = index === 1 && itemIndex === group.length - 1;
-                  const expanded = openSubmenu === item.href;
+                  const children = item.children ?? [];
+                  const active = isActive(item.href) || children.some(child => isActive(child.href));
+                  const alignRight = index === 1 && itemIndex >= group.length - 2;
+                  const expanded = openSubmenu === item.title;
                   const submenuId = `submenu-${index}-${itemIndex}`;
 
                   return (
                     <li
                       className="group/item relative border-b border-white/10 xl:border-b-0"
-                      key={item.href}
+                      key={item.title}
                     >
                       <Link
                         href={item.href}
-                        aria-current={active ? "page" : undefined}
+                        aria-current={pathname === item.href ? "page" : undefined}
                         onClick={close}
-                        className={`flex items-center gap-2.5 whitespace-nowrap py-4 text-[17px] font-medium transition-colors hover:text-[#68bdff] xl:py-3 xl:text-[clamp(15px,1.15vw,21px)] xl:group-focus-within/item:text-[#68bdff] ${active ? "text-[#68bdff]" : "text-white"} ${focusRing}`}
+                        className={`flex items-center gap-2 whitespace-nowrap py-4 text-[17px] font-medium transition-colors hover:text-[#04d3f7] xl:py-3 xl:text-[clamp(15px,1.15vw,21px)] xl:group-focus-within/item:text-[#04d3f7] ${active ? "text-[#04d3f7]" : "text-white"} ${focusRing}`}
                       >
                         {item.title}
-                        {item.children?.length ? (
+                        {children.length ? (
                           <ChevronDown
                             size={18}
                             aria-hidden="true"
@@ -163,14 +166,14 @@ export default function Header() {
                       </Link>
 
                       {/* Tap target for the submenu on phones and tablets */}
-                      {item.children?.length ? (
+                      {children.length ? (
                         <button
                           type="button"
                           aria-label={`${expanded ? content.hide : content.show} ${item.title} ${content.submenu}`}
                           aria-controls={submenuId}
                           aria-expanded={expanded}
-                          onClick={() => setOpenSubmenu(expanded ? null : item.href)}
-                          className="absolute right-0 top-1 flex h-12 w-12 cursor-pointer items-center justify-center text-white focus-visible:outline focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-[#68bdff] xl:hidden"
+                          onClick={() => setOpenSubmenu(expanded ? null : item.title)}
+                          className="absolute right-0 top-1 flex h-12 w-12 cursor-pointer items-center justify-center text-white focus-visible:outline focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-[#04d3f7] xl:hidden"
                         >
                           <ChevronDown
                             size={20}
@@ -180,20 +183,20 @@ export default function Header() {
                         </button>
                       ) : null}
 
-                      {item.children?.length ? (
+                      {children.length ? (
                         <div
                           id={submenuId}
                           className={`grid transition-[grid-template-rows,opacity,visibility] duration-300 ease-out motion-reduce:transition-none ${expanded ? "visible grid-rows-[1fr] opacity-100" : "invisible grid-rows-[0fr] opacity-0"} xl:contents`}
                         >
                           <ul
-                            className={`min-h-0 overflow-hidden xl:overflow-visible xl:invisible xl:absolute xl:top-full xl:min-w-[210px] xl:translate-y-2 xl:border xl:border-[#315d88] xl:bg-[#000000] xl:py-2.5 xl:opacity-0 xl:transition-all xl:duration-200 xl:group-focus-within/item:visible xl:group-focus-within/item:translate-y-0 xl:group-focus-within/item:opacity-100 xl:group-hover/item:visible xl:group-hover/item:translate-y-0 xl:group-hover/item:opacity-100 ${alignRight ? "xl:right-0" : "xl:left-0"}`}
+                            className={`nx-dropdown min-h-0 overflow-hidden xl:invisible xl:absolute xl:top-full xl:translate-y-2 xl:opacity-0 xl:transition-all xl:duration-200 xl:group-focus-within/item:visible xl:group-focus-within/item:translate-y-0 xl:group-focus-within/item:opacity-100 xl:group-hover/item:visible xl:group-hover/item:translate-y-0 xl:group-hover/item:opacity-100 ${alignRight ? "xl:right-0" : "xl:left-0"}`}
                           >
-                            {item.children.map(child => (
-                              <li key={child.href} className="last:pb-3 xl:last:pb-0">
+                            {children.map(child => (
+                              <li key={child.href}>
                                 <Link
                                   href={child.href}
                                   onClick={close}
-                                  className={`block px-5 py-2.5 text-[15px] transition-colors hover:text-[#68bdff] ${focusRing}`}
+                                  aria-current={pathname === child.href ? "page" : undefined}
                                 >
                                   {child.title}
                                 </Link>

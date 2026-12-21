@@ -1,0 +1,74 @@
+/* ---------- Gallery page ---------- */
+.gl-head { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 24px 40px; margin-bottom: clamp(18px, 2.5vw, 28px); }
+.gl-head p { margin-top: 10px; color: var(--muted); }
+.gl-filters { display: flex; flex-wrap: wrap; border: 1px solid #ffffff1a; background: #ffffff0d; }
+.gl-filters button { position: relative; isolation: isolate; min-height: 48px; padding: 0 18px; color: #dbe0e1; font-size: 14px; font-weight: 700; transition: color .3s; }
+.gl-filters button:hover { color: var(--accent); }
+.gl-filters button[aria-pressed="true"] { color: #0a0d12; }
+.gl-filters i { position: absolute; inset: 0; z-index: -1; background: var(--accent); }
+.gl-filters small { margin-left: 4px; font-size: 12px; opacity: .7; }
+
+/* Six columns: a feature tile takes 4x2, normal tiles 2x1, half tiles 3x1. */
+.gl-grid { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); grid-auto-rows: clamp(220px, 21vw, 300px); gap: clamp(12px, 1.6vw, 22px); }
+.gl-grid li { grid-column: span 2; }
+.gl-grid li.is-feature { grid-column: span 4; grid-row: span 2; }
+.gl-grid li.is-half { grid-column: span 3; }
+.gl-grid li.is-full { grid-column: 1 / -1; grid-row: span 2; }
+.gl-grid button { position: relative; isolation: isolate; display: block; width: 100%; height: 100%; overflow: hidden; border: 1px solid #ffffff1a; background: var(--surface); color: #ffffff; text-align: left; cursor: zoom-in; transition: border-color .3s, box-shadow .45s var(--ease); }
+.gl-grid img { z-index: -2; object-fit: cover; transition: transform 1s var(--ease); }
+.gl-grid button::before, .gl-grid button::after { content: ""; position: absolute; inset: 0; z-index: -1; }
+.gl-grid button::before { background: linear-gradient(0deg, #0a0d12e6, transparent 55%); }
+.gl-grid button::after { background: linear-gradient(155deg, #0a0d1200 20%, #7a2cf066 65%, #04d3f780); opacity: 0; transition: opacity .5s var(--ease); }
+.gl-grid button:is(:hover, :focus-visible) { border-color: var(--accent); box-shadow: 0 24px 50px -24px #04d3f773; }
+.gl-grid button:is(:hover, :focus-visible) img { transform: scale(1.07); }
+.gl-grid button:is(:hover, :focus-visible)::after { opacity: 1; }
+.gl-caption { position: absolute; left: 22px; right: 76px; bottom: 20px; display: grid; gap: 4px; transition: transform .45s var(--ease); }
+.gl-grid button:is(:hover, :focus-visible) .gl-caption { transform: translateY(-6px); }
+.gl-caption small, .gl-info small { color: var(--accent); font-size: 13px; font-weight: 700; }
+.gl-grid button:is(:hover, :focus-visible) .gl-caption small { color: #ffffff; }
+.gl-caption strong { font: 650 clamp(19px, 1.7vw, 24px)/1.2 var(--display); }
+.is-feature .gl-caption strong { font-size: clamp(22px, 2.6vw, 36px); }
+.gl-zoom { position: absolute; right: 20px; bottom: 20px; display: grid; place-items: center; width: 44px; height: 44px; background: var(--accent); color: #0a0d12; opacity: 0; transform: translateY(12px) scale(.8); transition: opacity .3s, transform .45s var(--ease-spring); }
+.gl-grid button:is(:hover, :focus-visible) .gl-zoom { opacity: 1; transform: none; }
+
+/* ---------- Photo popup (motion runs in GalleryBrowser.tsx) ---------- */
+html:has(.gl-popup[open]) { scrollbar-gutter: stable; }
+.gl-popup { position: fixed; inset: 0; width: 100%; height: 100%; max-width: none; max-height: none; margin: 0; padding: 0; border: 0; overflow: hidden; background: transparent; color: #ffffff; }
+.gl-popup::backdrop { background: transparent; }
+.gl-stage { display: grid; place-items: center; width: 100%; height: 100%; }
+.gl-backdrop { position: absolute; inset: 0; background: radial-gradient(circle at 50% 40%, #0a0d12e0, #0a0d12fa); backdrop-filter: blur(10px); }
+.gl-panel { position: relative; width: min(1100px, 92vw, calc((100dvh - 210px) * 16 / 9)); min-width: min(300px, 92vw); border: 1px solid #ffffff1a; background: var(--surface); box-shadow: 0 40px 120px -30px #04d3f74d; will-change: transform, opacity; }
+.gl-photo { position: relative; aspect-ratio: 16 / 9; overflow: hidden; background: #0a0d12; }
+.gl-slide { position: absolute; inset: 0; background-position: center; background-size: cover; touch-action: pan-y; cursor: grab; }
+.gl-slide:active { cursor: grabbing; }
+.gl-slide img { object-fit: cover; user-select: none; }
+.gl-popup :is(.gl-arrow, .gl-close) { position: absolute; z-index: 1; display: grid; place-items: center; width: 48px; height: 48px; border: 1px solid #ffffff26; background: #0a0d12cc; transition: background .25s, color .25s, border-color .25s; }
+.gl-popup :is(.gl-arrow, .gl-close):is(:hover, :focus-visible) { background: var(--accent); border-color: var(--accent); color: #0a0d12; }
+.gl-arrow { top: calc(50% - 24px); }
+.gl-arrow.is-prev { left: 14px; }
+.gl-arrow.is-next { right: 14px; }
+.gl-close { top: 14px; right: 14px; }
+.gl-info { display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 14px 20px; }
+.gl-info p { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 14px; }
+.gl-info strong { font: 650 20px/1.2 var(--display); }
+.gl-info > span { flex: none; color: var(--muted); font-variant-numeric: tabular-nums; }
+.gl-thumbs { position: relative; display: flex; gap: 8px; padding: 0 20px 18px; overflow-x: auto; scrollbar-width: none; }
+.gl-thumbs::-webkit-scrollbar { display: none; }
+.gl-thumbs button { position: relative; flex: 1 0 74px; max-width: 110px; height: 54px; overflow: hidden; border: 1px solid #ffffff1a; opacity: .5; transition: opacity .3s, border-color .3s; }
+.gl-thumbs button:is(:hover, [aria-current="true"]) { opacity: 1; }
+.gl-thumbs button[aria-current="true"] { border-color: var(--accent); }
+.gl-thumbs button:focus-visible { outline-offset: -2px; opacity: 1; }
+.gl-thumbs img { object-fit: cover; }
+
+@media (max-width: 1050px) {
+  .gl-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); grid-auto-rows: clamp(190px, 34vw, 300px); }
+  .gl-grid li, .gl-grid li.is-half { grid-column: span 1; }
+  .gl-grid li:is(.is-feature, .is-full) { grid-column: 1 / -1; grid-row: auto; }
+}
+@media (max-width: 640px) {
+  .gl-grid { grid-template-columns: minmax(0, 1fr); grid-auto-rows: 230px; }
+  .gl-filters { flex-wrap: nowrap; max-width: 100%; overflow-x: auto; scrollbar-width: none; }
+  .gl-filters button { flex: none; }
+  .gl-photo { aspect-ratio: 4 / 3; }
+  .gl-popup :is(.gl-arrow, .gl-close) { width: 42px; height: 42px; }
+}

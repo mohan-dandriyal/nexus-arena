@@ -1,637 +1,12 @@
 {
   "common": {
-    "InnerContent": {
-      "MatchGrid": {
-        "teams": {
-          "ghost": {
-            "name": "Ghost Protocol",
-            "photo": "ghost-protocol",
-            "color": "#b6a1ff"
-          },
-          "night": {
-            "name": "Night Shift",
-            "photo": "night-shift",
-            "color": "#4fd1ff"
-          },
-          "blaze": {
-            "name": "Blaze Hunters",
-            "photo": "blaze-hunters",
-            "color": "#ff7a45"
-          },
-          "volt": {
-            "name": "Volt Raiders",
-            "photo": "volt-raiders",
-            "color": "#ffd23f"
-          },
-          "iron": {
-            "name": "Iron Wall",
-            "photo": "iron-wall",
-            "color": "#3ee0a1"
-          },
-          "strike": {
-            "name": "Strike Unit",
-            "photo": "strike-unit",
-            "color": "#ff4f7b"
-          },
-          "crown": {
-            "name": "Royal Order",
-            "photo": "royal-order",
-            "color": "#f5c542"
-          },
-          "rocket": {
-            "name": "Orbit Squad",
-            "photo": "orbit-squad",
-            "color": "#5aa9ff"
-          },
-          "skull": {
-            "name": "Dead Zone",
-            "photo": "dead-zone",
-            "color": "#e2e2ea"
-          }
-        },
-        "matches": [
-          {
-            "id": "m1",
-            "status": "past",
-            "home": "ghost",
-            "away": "night",
-            "score": [
-              5,
-              3
-            ],
-            "date": "December 6, 2026",
-            "time": "7:30 pm"
-          },
-          {
-            "id": "m2",
-            "status": "upcoming",
-            "home": "blaze",
-            "away": "volt",
-            "score": null,
-            "date": "January 9, 2027",
-            "time": "6:00 pm"
-          },
-          {
-            "id": "m3",
-            "status": "past",
-            "home": "iron",
-            "away": "strike",
-            "score": [
-              8,
-              9
-            ],
-            "date": "December 13, 2026",
-            "time": "8:00 pm"
-          },
-          {
-            "id": "m4",
-            "status": "upcoming",
-            "home": "crown",
-            "away": "ghost",
-            "score": null,
-            "date": "January 16, 2027",
-            "time": "7:00 pm"
-          },
-          {
-            "id": "m5",
-            "status": "past",
-            "home": "rocket",
-            "away": "skull",
-            "score": [
-              6,
-              2
-            ],
-            "date": "December 18, 2026",
-            "time": "9:00 pm"
-          },
-          {
-            "id": "m6",
-            "status": "upcoming",
-            "home": "night",
-            "away": "iron",
-            "score": null,
-            "date": "January 23, 2027",
-            "time": "8:30 pm"
-          }
-        ],
-        "title": "Compete in epic tournaments",
-        "more": "All tournaments",
-        "moreHref": "/esports/tournaments",
-        "href": "/watch",
-        "past": "Past",
-        "upcoming": "Upcoming",
-        "results": "View results",
-        "details": "Match details",
-        "score": "Score",
-        "to": "to",
-        "versus": "Versus",
-        "vs": "vs",
-        "letters": [
-          "V",
-          "S"
-        ]
-      },
-      "teamCrest": "team crest",
-      "pointsSuffix": "pts",
-      "storyLabels": {
-        "show": "Show",
-        "story": "Story",
-        "of": "of"
-      },
-      "AboutSections": {
-        "features": [
-          {
-            "icon": "MonitorSmartphone",
-            "title": "PC, console and racing",
-            "text": "Performance PCs, private console lounges and sim rigs under one roof."
-          },
-          {
-            "icon": "UsersRound",
-            "title": "Play with your squad",
-            "text": "Choose side-by-side PC seats, a private console lounge or a group racing session."
-          }
-        ],
-        "stats": [
-          {
-            "value": 12,
-            "suffix": "K",
-            "label": "Happy players"
-          },
-          {
-            "value": 600,
-            "suffix": "",
-            "label": "Tournaments hosted"
-          },
-          {
-            "value": 15,
-            "suffix": "K",
-            "label": "Matches played"
-          },
-          {
-            "value": 80,
-            "suffix": "",
-            "label": "Gaming stations"
-          }
-        ],
-        "pillars": [
-          {
-            "title": "Our mission",
-            "text": "To give every player a comfortable, friendly place to play the games they love, with gear that never holds them back."
-          },
-          {
-            "title": "Our values",
-            "text": "Fair play, a welcoming crew and clean, well-kept stations. Everyone is a regular here, from first-timers to league teams."
-          },
-          {
-            "title": "We are dedicated to",
-            "text": "Keeping our hardware up to date, running weekly events and helping new players get set up."
-          }
-        ],
-        "team": [
-          {
-            "name": "Jun Park",
-            "role": "Cafe Manager",
-            "photo": "apex-jun"
-          },
-          {
-            "name": "Marcus Reed",
-            "role": "Head of Events & Tournaments",
-            "photo": "combo-pilot"
-          },
-          {
-            "name": "Priya Nair",
-            "role": "Esports Coach",
-            "photo": "pixel-rook"
-          },
-          {
-            "name": "Sofia Alvarez",
-            "role": "Community & Parties Lead",
-            "photo": "violet-hex"
-          }
-        ],
-        "introTitle": "About our gaming cafe",
-        "introText": "A gaming cafe built for players of every skill level. Drop in for a solo hour, meet your squad for practice or compete in a local tournament.",
-        "introImage": "/art/club-pc.webp",
-        "introAlt": "Players at the performance PC row",
-        "background": "/art/cafe-venue.webp",
-        "whoImage": "/art/cafe-stations.webp",
-        "whoAlt": "A gaming station with a curved monitor and headset",
-        "whoTitle": "Who we are",
-        "whoText": "A neighbourhood gaming cafe for every kind of player. Whether you’re a casual gamer or chasing ranked, we have the latest games, high-end stations and a crowd where you belong.",
-        "teamTitle": "Meet our team"
-      },
-      "CafeMenu": {
-        "menu": [
-          {
-            "icon": "Coffee",
-            "title": "Coffee & tea",
-            "items": [
-              [
-                "Flat white",
-                "$4.50"
-              ],
-              [
-                "Iced latte",
-                "$5"
-              ],
-              [
-                "Chai or matcha",
-                "$4.80"
-              ]
-            ]
-          },
-          {
-            "icon": "CupSoda",
-            "title": "Cold drinks",
-            "items": [
-              [
-                "Energy drinks",
-                "$3.50"
-              ],
-              [
-                "Fresh shakes",
-                "$6"
-              ],
-              [
-                "Soft drinks",
-                "$2.50"
-              ]
-            ]
-          },
-          {
-            "icon": "Pizza",
-            "title": "Hot food",
-            "items": [
-              [
-                "Stone-baked pizza",
-                "$12"
-              ],
-              [
-                "Loaded fries",
-                "$7"
-              ],
-              [
-                "Chicken wings (8)",
-                "$9"
-              ]
-            ]
-          },
-          {
-            "icon": "Sandwich",
-            "title": "Quick bites",
-            "items": [
-              [
-                "Toasted wraps",
-                "$7.50"
-              ],
-              [
-                "Nachos to share",
-                "$8"
-              ],
-              [
-                "Cookies & brownies",
-                "$3"
-              ]
-            ]
-          }
-        ],
-        "image": "/art/club-floor.webp",
-        "alt": "The cafe lounge with players at their stations",
-        "title": "Fuel up without leaving your seat",
-        "intro": "Order from the cafe bar or your station and we’ll bring it over. Spill-proof lids come with every drink."
-      },
-      "VenueSections": {
-        "kicker": "Play Zones",
-        "title": "Find your setup."
-      },
-      "ContactSection": {
-        "firstVisit": [
-          [
-            "Pick your station",
-            "Grab a performance PC, a private console lounge for the group, or a sim racing rig.",
-            "/about"
-          ],
-          [
-            "Book or walk in",
-            "Walk-ins are welcome when seats are free. Book ahead for evenings, weekends and groups.",
-            "/join"
-          ],
-          [
-            "Check the house rules",
-            "Age rules, bringing your own gear and how payment works.",
-            "/faq"
-          ]
-        ],
-        "checklist": "First visit checklist",
-        "learnMore": "Find out more",
-        "contactLabel": "Visit and contact the cafe",
-        "title": "Find the cafe",
-        "hours": "Opening hours",
-        "packagesHref": "/private-events",
-        "packages": "Party packages",
-        "bookHref": "/join",
-        "book": "Book a station"
-      },
-      "GalleryBrowser": {
-        "all": "All",
-        "title": "Take a look around",
-        "filter": "Filter photos by area",
-        "photo": "Photo",
-        "close": "Close",
-        "previous": "Previous photo",
-        "next": "Next photo",
-        "enlarge": "View larger"
-      },
-      "CatalogSection": {
-        "label": "Browse games"
-      },
-      "GameDetails": {
-        "back": "Games",
-        "backHref": "/games",
-        "overview": "Game overview",
-        "zones": "PC zone · Console lounge"
-      },
-      "NewsSections": {
-        "list": "Blog posts",
-        "read": "Read article",
-        "backHref": "/blog",
-        "back": "Blog",
-        "related": "Related",
-        "title": "Plan your next game night.",
-        "gamesHref": "/games",
-        "games": "Game library",
-        "tournamentsHref": "/esports/tournaments",
-        "tournaments": "Tournaments",
-        "plannerHref": "/join",
-        "planner": "Session planner",
-        "more": "More from the Blog"
-      },
-      "PrivateEventFormats": {
-        "formats": [
-          {
-            "title": "Birthday party",
-            "art": "cafe-lounge",
-            "copy": "A private console lounge for up to 12 guests, two hours of games and a host who runs the rounds."
-          },
-          {
-            "title": "Team social",
-            "art": "cafe-stations",
-            "copy": "Book a row of PCs side by side, mix newcomers with regular players and finish with a friendly match."
-          },
-          {
-            "title": "Private tournament",
-            "art": "cafe-events",
-            "copy": "Your own bracket on the tournament floor with check-in, game rules, the big screen for finals and prizes at the end."
-          }
-        ],
-        "title": "Party and group packages",
-        "description": "Pick a package, tell us your group size and date, and we’ll get the room and gaming stations ready.",
-        "href": "/join#reservation",
-        "book": "Book this package"
-      },
-      "RentalPlanner": {
-        "setups": [
-          {
-            "name": "Gaming PC",
-            "art": "pc",
-            "copy": "LAN nights and PC tournaments",
-            "items": [
-              "Desktop and display",
-              "Keyboard, mouse and headset",
-              "Power and display cables"
-            ]
-          },
-          {
-            "name": "Console Kit",
-            "art": "console",
-            "copy": "Private parties and local multiplayer",
-            "items": [
-              "Console and display",
-              "Two controllers",
-              "Power and HDMI cables"
-            ]
-          },
-          {
-            "name": "Racing Simulator",
-            "art": "sim",
-            "copy": "Time trials and racing events",
-            "items": [
-              "Cockpit seat and display",
-              "Wheel and pedals",
-              "Mounting frame and cables"
-            ]
-          }
-        ],
-        "briefTitle": "Nexus Arena rental brief",
-        "included": "Included:",
-        "disclaimer": "Planning document. Stock, delivery and pricing require confirmation.",
-        "filename": "nexus-rental-brief.txt",
-        "kicker": "Equipment",
-        "title": "Choose a rental setup.",
-        "contents": "What’s included",
-        "quantity": "Quantity",
-        "days": "Days",
-        "unit": "unit",
-        "units": "units",
-        "day": "day",
-        "daysPlural": "days",
-        "download": "Download brief",
-        "setup": "Setup",
-        "quantities": [
-          1,
-          2,
-          3,
-          4,
-          5,
-          6,
-          8,
-          10,
-          12
-        ],
-        "durations": [
-          1,
-          2,
-          3,
-          4,
-          5,
-          6,
-          7
-        ]
-      },
-      "PageIntro": {
-        "breadcrumb": "Breadcrumb",
-        "homeHref": "/",
-        "home": "Home"
-      },
-      "MatchDesk": {
-        "title": "On the big screen"
-      },
-      "blogPage": {
-        "metadata": {
-          "title": "Blog",
-          "description": "Gaming guides, tournament previews and group-session tips from Nexus Arena."
-        },
-        "title": "Blog",
-        "label": "Blog",
-        "description": "Guides for your first session, tactics to practice with your squad, and notes from the competition floor.",
-        "art": "club-event"
-      },
-      "watchPage": {
-        "metadata": {
-          "title": "Watch Parties",
-          "description": "Catch big matches, cafe cup finals and esports watch parties on our big screens."
-        },
-        "label": "Watch Parties",
-        "title": "Watch the big matches with us",
-        "description": "Watch local cup finals, pro league nights and esports matches on the arena’s big screens.",
-        "art": "cafe-events",
-        "sectionArt": "club-event",
-        "sectionTitle": "Play the next one yourself",
-        "text": "Every watch party is followed by open play on the tournament floor. Check the next cafe cup, sign up your team and take your turn on the big screen.",
-        "href": "/esports/tournaments",
-        "link": "See upcoming tournaments"
-      },
-      "privateEventsPage": {
-        "metadata": {
-          "title": "Private Gaming Events",
-          "description": "Plan a gaming birthday, team social or private esports bracket."
-        },
-        "label": "Private Events",
-        "title": "Get the group in the game.",
-        "description": "Choose a room and a format for your birthday, team social or private bracket.",
-        "art": "club-console",
-        "sectionArt": "club-event",
-        "alt": "Arena gaming stations set up for a group session",
-        "kicker": "RUN OF SHOW",
-        "sectionTitle": "Give each round room.",
-        "text": "Confirm the player count, decide who runs check-in and leave time for controller swaps or bracket delays.",
-        "href": "/faq",
-        "link": "Read the group FAQs"
-      },
-      "rentalsPage": {
-        "metadata": {
-          "title": "Gaming Equipment Rentals",
-          "description": "Compare PC, console and racing setups and export a rental planning brief."
-        },
-        "checks": [
-          [
-            "Room and power",
-            "Record your floor layout, power outlets, network access and cable routes. Set aside room for players to queue and move around each station."
-          ],
-          [
-            "Setup window",
-            "Allow time before doors open to test displays, controllers, audio and all game accounts on the same network."
-          ],
-          [
-            "Pickup and handover",
-            "Write down the delivery window, return date and person responsible for checking off the equipment list."
-          ]
-        ],
-        "label": "Rentals",
-        "title": "Take the setup with you.",
-        "description": "Compare PC, console and sim equipment for your own game night or event. Create a planning brief with equipment and quantities.",
-        "art": "club-pc",
-        "kicker": "EVENT CHECKLIST",
-        "checklist": "Before equipment arrives",
-        "checklistDescription": "The planner creates a reference brief. Availability, delivery and pricing are subject to confirmation."
-      },
-      "galleryPage": {
-        "bookHref": "/join",
-        "book": "Book a station",
-        "partyHref": "/private-events",
-        "party": "Party packages"
-      },
-      "gamesPage": {
-        "bookHref": "/join",
-        "book": "Book a station",
-        "gearHref": "/gear",
-        "gear": "See our setup"
-      },
-      "Header": {
-        "close": "Close menu",
-        "open": "Open menu",
-        "navigation": "Main navigation",
-        "hide": "Hide",
-        "show": "Show",
-        "submenu": "submenu"
-      }
-    },
     "Metadata": {
-      "siteName": "Nexus Arena",
       "title": {
         "default": "Nexus Arena | PC Gaming, Sim Racing & Esports",
         "template": "%s | Nexus Arena"
       },
       "description": "Plan a gaming session, explore PC and console play zones, follow tournaments and build a rental brief for your next event.",
-      "icon": "/nexus.svg",
-      "lang": "en",
-      "brand": {
-        "homeHref": "/",
-        "homeLabel": "Nexus Arena home",
-        "logo": {
-          "src": "/art/Nexus-Arena-Logo.png",
-          "alt": "Nexus Arena",
-          "width": 2172,
-          "height": 724
-        }
-      }
-    },
-    "Contact": {
-      "status": "Open today",
-      "hoursShort": "10:00 – 02:00",
-      "openDaily": "Open daily · 10:00 – 02:00",
-      "addressShort": "Level 2, Nexus District",
-      "address": "123 Main St, New York, NY, USA",
-      "addressLines": [
-        "123 Main St, New York, NY, USA"
-      ],
-      "phone": "+1 (000) 000-0000",
-      "email": "info@xyz.com",
-      "hours": [
-        {
-          "days": "Monday – Thursday",
-          "time": "10:00 – 01:00"
-        },
-        {
-          "days": "Friday",
-          "time": "10:00 – 03:00"
-        },
-        {
-          "days": "Saturday",
-          "time": "09:00 – 03:00"
-        },
-        {
-          "days": "Sunday",
-          "time": "09:00 – 00:00"
-        }
-      ],
-      "socials": [
-        {
-          "icon": "Discord",
-          "label": "Discord",
-          "href": "https://discord.com"
-        },
-        {
-          "icon": "Twitch",
-          "label": "Twitch",
-          "href": "https://twitch.tv"
-        },
-        {
-          "icon": "Instagram",
-          "label": "Instagram",
-          "href": "https://instagram.com"
-        },
-        {
-          "icon": "X",
-          "label": "X",
-          "href": "https://x.com"
-        },
-        {
-          "icon": "YouTube",
-          "label": "YouTube",
-          "href": "https://youtube.com"
-        }
-      ]
+      "language": "en"
     },
     "Header": {
       "variants": {
@@ -652,29 +27,80 @@
               "children": []
             },
             {
-              "title": "About",
+              "title": "About Us",
               "href": "/about",
-              "children": []
+              "children": [
+                {
+                  "title": "Our cafe",
+                  "href": "/about"
+                },
+                {
+                  "title": "Memberships",
+                  "href": "/community"
+                },
+                {
+                  "title": "Player reviews",
+                  "href": "/testimonials"
+                },
+                {
+                  "title": "FAQs",
+                  "href": "/faq"
+                }
+              ]
             },
             {
               "title": "Games",
               "href": "/games",
-              "children": []
+              "children": [
+                {
+                  "title": "Game library",
+                  "href": "/games"
+                },
+                {
+                  "title": "PCs & gaming gear",
+                  "href": "/gear"
+                }
+              ]
             },
             {
               "title": "Esports",
               "href": "/esports",
-              "children": []
+              "children": [
+                {
+                  "title": "Esports overview",
+                  "href": "/esports"
+                },
+                {
+                  "title": "Tournaments",
+                  "href": "/esports/tournaments"
+                },
+                {
+                  "title": "Teams",
+                  "href": "/esports/teams"
+                },
+                {
+                  "title": "Watch parties",
+                  "href": "/watch"
+                }
+              ]
             },
             {
-              "title": "Rentals",
-              "href": "/rentals",
-              "children": []
-            },
-            {
-              "title": "Private Events",
-              "href": "/private-events",
-              "children": []
+              "title": "Book a Visit",
+              "href": "/join",
+              "children": [
+                {
+                  "title": "Book a station",
+                  "href": "/join"
+                },
+                {
+                  "title": "Parties & private events",
+                  "href": "/private-events"
+                },
+                {
+                  "title": "Equipment rentals",
+                  "href": "/rentals"
+                }
+              ]
             },
             {
               "title": "Gallery",
@@ -684,6 +110,11 @@
             {
               "title": "Blog",
               "href": "/blog",
+              "children": []
+            },
+            {
+              "title": "Contact",
+              "href": "/contact",
               "children": []
             }
           ]
@@ -698,7 +129,7 @@
             "title": "Ready to",
             "accent": "play?",
             "description": "Grab a station tonight, bring the squad this weekend, or sign up for the next cup.",
-            "image": "arena-hero",
+            "image": "velocity",
             "primary": {
               "label": "Book a station",
               "href": "/join"
@@ -706,7 +137,8 @@
             "secondary": {
               "label": "See tournaments",
               "href": "/esports/tournaments"
-            }
+            },
+            "imageAlt": "A white racing craft on a neon-lit lunar track"
           },
           "ticker": [
             "Iron Front",
@@ -728,7 +160,7 @@
               "title": "Play",
               "links": [
                 {
-                  "label": "Play zones",
+                  "label": "Our cafe",
                   "href": "/about"
                 },
                 {
@@ -740,15 +172,15 @@
                   "href": "/games"
                 },
                 {
-                  "label": "Gaming gear",
+                  "label": "PCs & gaming gear",
                   "href": "/gear"
                 },
                 {
-                  "label": "Membership",
+                  "label": "Memberships",
                   "href": "/community"
                 },
                 {
-                  "label": "Player stories",
+                  "label": "Player reviews",
                   "href": "/testimonials"
                 }
               ]
@@ -757,11 +189,11 @@
               "title": "Compete",
               "links": [
                 {
-                  "label": "Esports",
+                  "label": "Esports overview",
                   "href": "/esports"
                 },
                 {
-                  "label": "Tournament calendar",
+                  "label": "Tournaments",
                   "href": "/esports/tournaments#calendar"
                 },
                 {
@@ -769,7 +201,7 @@
                   "href": "/esports/teams"
                 },
                 {
-                  "label": "Match Desk",
+                  "label": "Watch parties",
                   "href": "/watch"
                 },
                 {
@@ -782,11 +214,11 @@
               "title": "Plan a visit",
               "links": [
                 {
-                  "label": "Session planner",
+                  "label": "Book a station",
                   "href": "/join"
                 },
                 {
-                  "label": "Private events",
+                  "label": "Parties & private events",
                   "href": "/private-events"
                 },
                 {
@@ -794,7 +226,7 @@
                   "href": "/rentals"
                 },
                 {
-                  "label": "Visitor information",
+                  "label": "Contact us",
                   "href": "/contact"
                 },
                 {
@@ -828,137 +260,17 @@
               "href": "/community"
             }
           ],
-          "backToTop": "Back to top"
+          "backToTop": "Back to top",
+          "background": "club-console"
         }
       }
     },
-    "UI": {
-      "skipLink": "Skip to content",
-      "notFound": {
-        "label": "404",
-        "title": "Page not found",
-        "art": "club-floor",
-        "description": "This address doesn’t match a page in Nexus Arena.",
-        "action": {
-          "label": "Back to home",
-          "href": "/"
-        }
-      },
-      "carousel": {
-        "pause": "Pause slideshow",
-        "play": "Play slideshow",
-        "previous": "Previous",
-        "next": "Next",
-        "select": "Select a slide"
-      },
-      "storiesCarouselLabel": "Player reviews",
-      "statsLabel": "Nexus Arena in numbers",
-      "demoPricing": "Demo pricing, nothing is charged."
-    },
-    "Forms": {
-      "contact": {
-        "kicker": "SEND A MESSAGE",
-        "title": "Questions? Parties? Team bookings?",
-        "name": {
-          "label": "Name",
-          "placeholder": "Your name"
-        },
-        "email": {
-          "label": "Email",
-          "placeholder": "you@email.com"
-        },
-        "topic": {
-          "label": "Topic",
-          "options": [
-            "Session planning",
-            "Private gaming event",
-            "Equipment rental",
-            "Tournament question"
-          ]
-        },
-        "message": {
-          "label": "Message",
-          "placeholder": "Tell us what you’re planning…"
-        },
-        "submit": "Send message",
-        "success": "Thanks! Your message is saved on this device. For a quick answer, call or email the front desk."
-      },
-      "planner": {
-        "kicker": "SESSION PLANNER",
-        "title": "Set up your visit",
-        "description": "Pick a station, a time and your squad size. Your booking details are kept on this device; call or email the front desk to lock in the slot.",
-        "steps": [
-          "Choose your setup",
-          "Pick a time",
-          "Bring the squad"
-        ],
-        "date": "Visit date",
-        "time": "Start time",
-        "durationLabel": "Session length",
-        "hourUnit": "h",
-        "durations": [
-          "1 hour",
-          "2 hours",
-          "3 hours",
-          "4 hours"
-        ],
-        "defaultDuration": "2 hours",
-        "maxPlayers": 16,
-        "addPlayer": "Add a player",
-        "removePlayer": "Remove a player",
-        "player": "player",
-        "players": "players",
-        "summaryKicker": "YOUR SESSION",
-        "summaryDate": "Date",
-        "summaryTime": "Start · length",
-        "summaryPlayers": "Players",
-        "notSet": "Not set",
-        "totalLabel": "Estimated total",
-        "submit": "Save my booking",
-        "pastError": "Choose a date and time in the future.",
-        "success": "Your booking details are saved. Show them at the front desk or call us to confirm.",
-        "savedTitle": "Your booking",
-        "at": "at"
-      },
-      "profile": {
-        "kicker": "04 · JOIN THE CLUB",
-        "title": "Create your player card",
-        "description": "Pick a handle and your favourite way to play, then show your card at the front desk to start a membership. Saved on this device only.",
-        "handle": {
-          "label": "Display name",
-          "placeholder": "e.g. PixelRook"
-        },
-        "genreLabel": "Favourite genre",
-        "platformLabel": "Main platform",
-        "platforms": [
-          "PC",
-          "Console",
-          "Sim racing"
-        ],
-        "submit": "Save profile",
-        "tooShort": "Enter a display name with at least 3 characters.",
-        "savedPrefix": "Profile saved for",
-        "card": {
-          "rank": "ROOKIE",
-          "club": "NEXUS CLUB",
-          "fallbackHandle": "YourHandle",
-          "stats": [
-            {
-              "value": "0",
-              "label": "Sessions"
-            },
-            {
-              "value": "0",
-              "label": "Cups"
-            },
-            {
-              "value": "Lv 1",
-              "label": "Level"
-            }
-          ],
-          "memberSince": "Member since 2026"
-        }
-      }
+    "NotFound": {
+      "code": "404",
+      "title": "Page not found",
+      "description": "This address doesn’t match a page in Nexus Arena.",
+      "buttonText": "Back to home",
+      "buttonUrl": "/"
     }
   },
   "categories": {
@@ -1032,16 +344,6 @@
               ]
             },
             "about": {
-              "seo": {
-                "title": "The Venue",
-                "description": "Performance PCs, private console lounges and sim racing rigs, all under one roof and open late every day."
-              },
-              "banner": {
-                "label": "About",
-                "title": "Your local gaming cafe",
-                "description": "Performance PCs, private console lounges and sim racing rigs, all under one roof and open late every day.",
-                "art": "cafe-venue"
-              },
               "components": [
                 {
                   "key": "PageBanner",
@@ -1074,17 +376,6 @@
               ]
             },
             "community": {
-              "seo": {
-                "title": "Membership",
-                "description": "From a quick drop-in to a monthly pass, pick the plan that fits how often you visit the cafe."
-              },
-              "banner": {
-                "label": "Membership",
-                "title": "Play more, pay less",
-                "description": "From a quick drop-in to a monthly pass, pick the plan that fits how often you visit the cafe.",
-                "art": "cafe-lounge"
-              },
-              "pricingTitle": "Membership Plans",
               "components": [
                 {
                   "key": "PageBanner",
@@ -1101,16 +392,6 @@
               ]
             },
             "contact": {
-              "seo": {
-                "title": "Visitor Information",
-                "description": "Find us, check today’s opening hours, or send the front desk a question about bookings, parties and group nights."
-              },
-              "banner": {
-                "label": "Contact",
-                "title": "Visit the cafe",
-                "description": "Find us, check today’s opening hours, or send the front desk a question about bookings, parties and group nights.",
-                "art": "cafe-venue"
-              },
               "components": [
                 {
                   "key": "PageBanner",
@@ -1127,16 +408,6 @@
               ]
             },
             "esports": {
-              "seo": {
-                "title": "Esports",
-                "description": "Weekly in-house cups, league nights and big-screen finals on our tournament floor. Walk in, sign up and play."
-              },
-              "banner": {
-                "label": "Esports",
-                "title": "Compete at the cafe",
-                "description": "Weekly in-house cups, league nights and big-screen finals on our tournament floor. Walk in, sign up and play.",
-                "art": "cafe-events"
-              },
               "components": [
                 {
                   "key": "PageBanner",
@@ -1161,16 +432,6 @@
               ]
             },
             "faq": {
-              "seo": {
-                "title": "Frequently Asked Questions",
-                "description": "Opening hours, prices, age rules, bringing your own gear and how bookings work."
-              },
-              "banner": {
-                "label": "FAQ",
-                "title": "Good to know before you visit",
-                "description": "Opening hours, prices, age rules, bringing your own gear and how bookings work.",
-                "art": "cafe-stations"
-              },
               "components": [
                 {
                   "key": "PageBanner",
@@ -1187,16 +448,6 @@
               ]
             },
             "games": {
-              "seo": {
-                "title": "Game Library",
-                "description": "Browse what’s installed on our PCs, consoles and racing rigs, then book the station that runs your pick."
-              },
-              "banner": {
-                "label": "Games",
-                "title": "Games on our stations",
-                "description": "Browse what’s installed on our PCs, consoles and racing rigs, then book the station that runs your pick.",
-                "art": "cafe-gear"
-              },
               "components": [
                 {
                   "key": "PageBanner",
@@ -1213,16 +464,6 @@
               ]
             },
             "gear": {
-              "seo": {
-                "title": "Gaming Gear",
-                "description": "The monitors, peripherals, controllers and racing rigs waiting at every station, with tips to get comfortable fast."
-              },
-              "banner": {
-                "label": "Gear",
-                "title": "Inside our setup",
-                "description": "The monitors, peripherals, controllers and racing rigs waiting at every station, with tips to get comfortable fast.",
-                "art": "cafe-gear"
-              },
               "components": [
                 {
                   "key": "PageBanner",
@@ -1239,17 +480,6 @@
               ]
             },
             "join": {
-              "seo": {
-                "title": "Reserve a Station",
-                "description": "Pick a station, choose your group size and time slot, and see the price before you send your booking request."
-              },
-              "banner": {
-                "label": "Booking",
-                "title": "Book your station",
-                "description": "Pick a station, choose your group size and time slot, and see the price before you send your booking request.",
-                "art": "cafe-stations"
-              },
-              "pricingTitle": "Save with a pass",
               "components": [
                 {
                   "key": "PageBanner",
@@ -1270,16 +500,6 @@
               ]
             },
             "news": {
-              "seo": {
-                "title": "Journal",
-                "description": "Play guides, practice tips and tournament previews from the team at the cafe."
-              },
-              "banner": {
-                "label": "NEXUS JOURNAL",
-                "title": "Notes from the floor.",
-                "description": "Play guides, practice tips and tournament previews from the team at the cafe.",
-                "art": "club-console"
-              },
               "components": [
                 {
                   "key": "PageBanner",
@@ -1296,16 +516,6 @@
               ]
             },
             "testimonials": {
-              "seo": {
-                "title": "Player Stories",
-                "description": "Regulars, families and squads share how their nights at the cafe played out."
-              },
-              "banner": {
-                "label": "Reviews",
-                "title": "What our players say",
-                "description": "Regulars, families and squads share how their nights at the cafe played out.",
-                "art": "cafe-lounge"
-              },
               "components": [
                 {
                   "key": "PageBanner",
@@ -1318,16 +528,6 @@
               ]
             },
             "teams": {
-              "seo": {
-                "title": "Teams",
-                "description": "Meet the squads who practise at the cafe every week and fly our colours at local tournaments."
-              },
-              "banner": {
-                "label": "Teams",
-                "title": "Our house teams",
-                "description": "Meet the squads who practise at the cafe every week and fly our colours at local tournaments.",
-                "art": "cafe-events"
-              },
               "components": [
                 {
                   "key": "PageBanner",
@@ -1344,16 +544,6 @@
               ]
             },
             "leaderboard": {
-              "seo": {
-                "title": "Leaderboard",
-                "description": "Compare teams by wins, points and region throughout the season."
-              },
-              "banner": {
-                "label": "Leaderboard",
-                "title": "Season standings.",
-                "description": "Compare teams by wins, points and region throughout the season.",
-                "art": "club-event"
-              },
               "components": [
                 {
                   "key": "PageBanner",
@@ -1370,16 +560,6 @@
               ]
             },
             "schedule": {
-              "seo": {
-                "title": "Schedule",
-                "description": "Find the next tournament date and work out when to bring your squad."
-              },
-              "banner": {
-                "label": "Schedule",
-                "title": "The event calendar.",
-                "description": "Find the next tournament date and work out when to bring your squad.",
-                "art": "club-floor"
-              },
               "components": [
                 {
                   "key": "PageBanner",
@@ -1396,16 +576,6 @@
               ]
             },
             "tournaments": {
-              "seo": {
-                "title": "Tournaments",
-                "description": "See dates, formats and prizes for our in-house cups, then sign your team up at the front desk or online."
-              },
-              "banner": {
-                "label": "Tournaments",
-                "title": "Upcoming cafe tournaments",
-                "description": "See dates, formats and prizes for our in-house cups, then sign your team up at the front desk or online.",
-                "art": "cafe-events"
-              },
               "components": [
                 {
                   "key": "PageBanner",
@@ -1453,16 +623,6 @@
               ]
             },
             "gallery": {
-              "seo": {
-                "title": "Gallery",
-                "description": "Photos of our PC zone, console lounges, sim racing bay and tournament nights."
-              },
-              "banner": {
-                "label": "Gallery",
-                "title": "Inside the cafe",
-                "description": "Take a look around our PC zone, console lounges, sim racing bay and tournament nights before your first visit.",
-                "art": "cafe-venue"
-              },
               "components": [
                 {
                   "key": "PageBanner",
@@ -1888,53 +1048,53 @@
                 },
                 {
                   "art": "club-pc",
-                  "title": "Performance PC row",
+                  "title": "Competitive PC setup",
                   "tag": "PC Zone"
                 },
                 {
                   "art": "cafe-stations",
-                  "title": "Corner battle stations",
+                  "title": "Illuminated gaming stations",
                   "tag": "PC Zone"
                 },
                 {
                   "art": "cafe-gear",
-                  "title": "Every desk, fully kitted",
+                  "title": "Headset and mouse at a gaming desk",
                   "tag": "PC Zone"
                 },
                 {
                   "art": "club-console",
-                  "title": "Private console lounge",
+                  "title": "Friends playing a console game",
                   "tag": "Console Lounge"
                 },
                 {
                   "art": "cafe-lounge",
-                  "title": "Big-screen couch lounge",
+                  "title": "Game controllers on the couch",
                   "tag": "Console Lounge"
                 },
                 {
                   "art": "club-sim",
-                  "title": "Triple-screen racing rig",
+                  "title": "Racing simulator at a gaming event",
                   "tag": "Sim Racing"
                 },
                 {
                   "art": "cafe-sim",
-                  "title": "Sim racing bay",
+                  "title": "A player driving a racing simulator",
                   "tag": "Sim Racing"
                 },
                 {
                   "art": "club-event",
-                  "title": "Friday cup finals",
+                  "title": "Players at an esports tournament",
                   "tag": "Tournaments"
                 },
                 {
                   "art": "cafe-events",
-                  "title": "League night on the big screen",
+                  "title": "Esports tournament stage",
                   "tag": "Tournaments"
                 },
                 {
                   "art": "club-floor",
-                  "title": "Late-night sessions",
-                  "tag": "Cafe & Lounge"
+                  "title": "Tournament players at their PCs",
+                  "tag": "Tournaments"
                 }
               ]
             }
@@ -2506,10 +1666,72 @@
                   "category": "First Visit",
                   "art": "club-console",
                   "description": "Choose a setup, give everyone time to play and plan for late arrivals.",
-                  "paragraphs": [
-                    "Start by listing your players and deciding whether you want to share a screen or sit side by side. A console room works for couch co-op and quick matches. A row of PCs gives the group room for individual accounts and team chat.",
-                    "Pick one game for the full group and one short warm-up for early arrivals. Try controllers and audio during the warm-up so you can fix setup problems before anyone loses playing time.",
-                    "For a racing session, use one circuit and switch drivers every few laps. For a private bracket, add a short break between rounds and leave one spare slot for a late arrival."
+                  "coverAlt": "Two friends laughing on a red sofa with game controllers",
+                  "glance": [
+                    {
+                      "label": "Best for",
+                      "value": "Groups on their first visit"
+                    },
+                    {
+                      "label": "Setup",
+                      "value": "Console room or a row of PCs"
+                    },
+                    {
+                      "label": "Plan for",
+                      "value": "One main game and one warm-up"
+                    }
+                  ],
+                  "sections": [
+                    {
+                      "title": "Choose where you’ll play",
+                      "paragraphs": [
+                        "Start by listing your players and deciding whether you want to share a screen or sit side by side. A console room works for couch co-op and quick matches. A row of PCs gives the group room for individual accounts and team chat.",
+                        "If half the group wants couch co-op and the other half wants PCs, start together on the console and split up later. Agree on a time to swap so nobody waits around."
+                      ]
+                    },
+                    {
+                      "title": "Pick the games early",
+                      "paragraphs": [
+                        "Pick one game for the full group and one short warm-up for early arrivals. Try controllers and audio during the warm-up so you can fix setup problems before anyone loses playing time.",
+                        "Check that everyone knows the controls before the main game starts. Pair a new player with someone who has played before, and save the competitive modes for later in the night."
+                      ]
+                    },
+                    {
+                      "title": "Give everyone a turn",
+                      "paragraphs": [
+                        "For a racing session, use one circuit and switch drivers every few laps. For a private bracket, add a short break between rounds and leave one spare slot for a late arrival.",
+                        "Keep turns short and let the winner stay on for no more than two rounds. That keeps the queue moving and gives quieter players the same time at the controls."
+                      ]
+                    },
+                    {
+                      "title": "Finish the night well",
+                      "paragraphs": [
+                        "Leave the last 15 minutes for one easy game that everyone can join. It’s a relaxed way to end, and a good moment to agree on a date for the next one."
+                      ]
+                    }
+                  ],
+                  "images": [
+                    {
+                      "art": "cafe-lounge",
+                      "alt": "Friends sitting close together with controllers in hand",
+                      "caption": "Couch co-op keeps the whole group in one conversation."
+                    },
+                    {
+                      "art": "cafe-stations",
+                      "alt": "A row of PC stations with glowing red keyboards",
+                      "caption": "A row of PCs suits groups who want their own screen."
+                    },
+                    {
+                      "art": "cafe-sim",
+                      "alt": "Hands on a sim racing wheel",
+                      "caption": "Swap drivers every few laps on the racing rig."
+                    }
+                  ],
+                  "tips": [
+                    "Confirm how many players are coming",
+                    "Choose one main game and one warm-up",
+                    "Test controllers and audio first",
+                    "Keep one spare slot for late arrivals"
                   ]
                 },
                 {
@@ -2518,10 +1740,76 @@
                   "category": "Deep dive",
                   "art": "velocity",
                   "description": "How orbital tracks make momentum feel like a resource.",
-                  "paragraphs": [
-                    "Velocity Zero rewards drivers who read a track two turns ahead. Enter a corner at the right angle and you carry speed through the exit, leaving boost available for the next straight.",
-                    "In time trials, compare ghost replays at individual checkpoints. A slower lap can still contain your strongest route through one sector. Combine those sectors before chasing a full-lap record.",
-                    "Plan a 20-minute practice block: three untimed laps to learn braking points, three laps to compare sectors and one final run to apply what changed."
+                  "coverAlt": "White antigravity racer speeding along a neon track on the moon",
+                  "glance": [
+                    {
+                      "label": "Game",
+                      "value": "Velocity Zero"
+                    },
+                    {
+                      "label": "Genre",
+                      "value": "Racing"
+                    },
+                    {
+                      "label": "Modes",
+                      "value": "Solo and multiplayer"
+                    },
+                    {
+                      "label": "Practice block",
+                      "value": "20 minutes"
+                    }
+                  ],
+                  "sections": [
+                    {
+                      "title": "Read two turns ahead",
+                      "paragraphs": [
+                        "Velocity Zero rewards drivers who read a track two turns ahead. Enter a corner at the right angle and you carry speed through the exit, leaving boost available for the next straight.",
+                        "Look at the exit of the corner, not the entry. If you have to correct the machine halfway through, you turned in too early, so wait a moment longer on the next lap."
+                      ]
+                    },
+                    {
+                      "title": "Compare one sector at a time",
+                      "paragraphs": [
+                        "In time trials, compare ghost replays at individual checkpoints. A slower lap can still contain your strongest route through one sector. Combine those sectors before chasing a full-lap record.",
+                        "Pick the sector where you lose the most time and work on that alone. One clean corner repeated five times teaches you more than five rushed laps."
+                      ]
+                    },
+                    {
+                      "title": "Build a 20-minute practice block",
+                      "paragraphs": [
+                        "Plan a 20-minute practice block: three untimed laps to learn braking points, three laps to compare sectors and one final run to apply what changed.",
+                        "Write down one thing after each block: the corner that improved, or the one that still costs you time. Start the next session there."
+                      ]
+                    },
+                    {
+                      "title": "Race other people",
+                      "paragraphs": [
+                        "Once your laps are steady, try drafting. Follow close behind on the straights, save your boost, and pull out only when you can see a clean line into the next corner."
+                      ]
+                    }
+                  ],
+                  "images": [
+                    {
+                      "art": "club-sim",
+                      "alt": "Player seated in a racing simulator with a curved display",
+                      "caption": "A cockpit seat makes it easier to feel your braking points."
+                    },
+                    {
+                      "art": "cafe-sim",
+                      "alt": "Hands turning a sim racing wheel",
+                      "caption": "Small, smooth steering inputs protect your speed."
+                    },
+                    {
+                      "art": "club-pc",
+                      "alt": "PC stations lit in red and blue",
+                      "caption": "Prefer a keyboard? Practice the same block at a PC."
+                    }
+                  ],
+                  "tips": [
+                    "Run three untimed laps first",
+                    "Compare checkpoints, not only lap times",
+                    "Save boost for the longest straight",
+                    "Note one corner to improve next time"
                   ]
                 },
                 {
@@ -2530,10 +1818,76 @@
                   "category": "Esports",
                   "art": "iron",
                   "description": "What to practice before your first squad tournament.",
-                  "paragraphs": [
-                    "Give every player one area to watch and agree on short names for each route. Practice rotating as a group after an objective changes, especially when you start on the weaker side of the map.",
-                    "The first day uses double elimination. After a loss, note the round where you lost control of the map and look for the earliest decision your team could change.",
-                    "For a five-player roster, give one person the round timer and let another lead callouts. Between games, review one useful adjustment instead of every mistake."
+                  "coverAlt": "Armored fighter with a glowing red visor in a burning city",
+                  "glance": [
+                    {
+                      "label": "Event",
+                      "value": "Neon Cup"
+                    },
+                    {
+                      "label": "Game",
+                      "value": "Iron Front"
+                    },
+                    {
+                      "label": "Format",
+                      "value": "5v5, double elimination"
+                    },
+                    {
+                      "label": "Final",
+                      "value": "Best of five"
+                    }
+                  ],
+                  "sections": [
+                    {
+                      "title": "Give every player a job",
+                      "paragraphs": [
+                        "Give every player one area to watch and agree on short names for each route. Practice rotating as a group after an objective changes, especially when you start on the weaker side of the map.",
+                        "Run at least one practice match from each side of the map. Your plan should still work when you start in the weaker position."
+                      ]
+                    },
+                    {
+                      "title": "Learn from a loss quickly",
+                      "paragraphs": [
+                        "The first day uses double elimination. After a loss, note the round where you lost control of the map and look for the earliest decision your team could change.",
+                        "Double elimination means one loss doesn’t end your run. Take a short break, choose a single change and go into the next match with that in mind."
+                      ]
+                    },
+                    {
+                      "title": "Keep callouts simple",
+                      "paragraphs": [
+                        "For a five-player roster, give one person the round timer and let another lead callouts. Between games, review one useful adjustment instead of every mistake.",
+                        "Say where, how many and what next, then stop talking. Short calls leave room for the player who is closest to the fight."
+                      ]
+                    },
+                    {
+                      "title": "Prepare for match day",
+                      "paragraphs": [
+                        "Arrive early enough to adjust your chair, screen and headset without rushing. Check your sensitivity settings and play one relaxed warm-up round as a team."
+                      ]
+                    }
+                  ],
+                  "images": [
+                    {
+                      "art": "club-floor",
+                      "alt": "Team of players with headsets seated in a row of PCs",
+                      "caption": "Practice in the same seating order you’ll use on the day."
+                    },
+                    {
+                      "art": "arena-hero",
+                      "alt": "Players at PCs on a dark tournament stage",
+                      "caption": "Stage matches feel different, so warm up as a team."
+                    },
+                    {
+                      "art": "cafe-gear",
+                      "alt": "White headset, mouse and keyboard on a desk",
+                      "caption": "Check your headset and mouse settings before you queue."
+                    }
+                  ],
+                  "tips": [
+                    "Confirm all five players",
+                    "Choose one shot-caller and one timekeeper",
+                    "Practice from both sides of the map",
+                    "Review one change between games"
                   ]
                 },
                 {
@@ -2542,10 +1896,76 @@
                   "category": "Community",
                   "art": "rift",
                   "description": "Book side-by-side seats and pick games the whole group can join.",
-                  "paragraphs": [
-                    "Book neighbouring PCs or a private console suite a few days ahead, especially for Friday and Saturday nights when the floor fills up fast.",
-                    "Ask the front desk which titles are installed on each zone. Check the mode and genre before you book so your session matches how you actually play.",
-                    "Keep a two-game shortlist for group nights: one short rotation for late arrivals and one longer title for when everyone is ready."
+                  "coverAlt": "Hooded mage holding a crystal staff in front of a purple portal",
+                  "glance": [
+                    {
+                      "label": "Best for",
+                      "value": "Regular squads"
+                    },
+                    {
+                      "label": "Busiest nights",
+                      "value": "Friday and Saturday"
+                    },
+                    {
+                      "label": "Book",
+                      "value": "A few days ahead"
+                    },
+                    {
+                      "label": "Shortlist",
+                      "value": "Two games"
+                    }
+                  ],
+                  "sections": [
+                    {
+                      "title": "Book seats together",
+                      "paragraphs": [
+                        "Book neighbouring PCs or a private console suite a few days ahead, especially for Friday and Saturday nights when the floor fills up fast.",
+                        "Send one person to handle the booking and share the time with everyone else. It avoids double bookings and last-minute seat changes."
+                      ]
+                    },
+                    {
+                      "title": "Check the games first",
+                      "paragraphs": [
+                        "Ask the front desk which titles are installed on each zone. Check the mode and genre before you book so your session matches how you actually play.",
+                        "Ask about player limits too. A game that works for four can leave a fifth person watching, so have a mode ready that fits the whole group."
+                      ]
+                    },
+                    {
+                      "title": "Keep a two-game shortlist",
+                      "paragraphs": [
+                        "Keep a two-game shortlist for group nights: one short rotation for late arrivals and one longer title for when everyone is ready.",
+                        "Let a different person choose the second game each time. Everyone gets a favourite on the list, and the group tries something new."
+                      ]
+                    },
+                    {
+                      "title": "Make it a habit",
+                      "paragraphs": [
+                        "Choose a regular night and keep the same start time. A fixed plan every two weeks is easier to keep than a new vote in the group chat each time."
+                      ]
+                    }
+                  ],
+                  "images": [
+                    {
+                      "art": "club-event",
+                      "alt": "Player with a headset at a curved monitor beside teammates",
+                      "caption": "Side-by-side seats make team chat easier."
+                    },
+                    {
+                      "art": "club-console",
+                      "alt": "Two friends laughing on a sofa with controllers",
+                      "caption": "A console suite works well for smaller groups."
+                    },
+                    {
+                      "art": "cafe-venue",
+                      "alt": "Empty gaming chairs lined up at neon-lit PCs",
+                      "caption": "Book early to get neighbouring seats at the weekend."
+                    }
+                  ],
+                  "tips": [
+                    "Agree on a date and group size",
+                    "Book neighbouring seats",
+                    "Check the games and player limits",
+                    "Pick one short and one long game"
                   ]
                 }
               ]
@@ -3009,6 +2429,976 @@
               "title": "Inside the cafe",
               "description": "Take a look around our PC zone, console lounges, sim racing bay and tournament nights before your first visit.",
               "art": "cafe-venue"
+            }
+          }
+        },
+        "NexusArenaInnerContentData": {
+          "variants": {
+            "NexusArenaInnerContentData": {
+              "MatchGrid": {
+                "teams": {
+                  "ghost": {
+                    "name": "Ghost Protocol",
+                    "photo": "ghost-protocol",
+                    "color": "#b6a1ff"
+                  },
+                  "night": {
+                    "name": "Night Shift",
+                    "photo": "night-shift",
+                    "color": "#4fd1ff"
+                  },
+                  "blaze": {
+                    "name": "Blaze Hunters",
+                    "photo": "blaze-hunters",
+                    "color": "#ff7a45"
+                  },
+                  "volt": {
+                    "name": "Volt Raiders",
+                    "photo": "volt-raiders",
+                    "color": "#ffd23f"
+                  },
+                  "iron": {
+                    "name": "Iron Wall",
+                    "photo": "iron-wall",
+                    "color": "#3ee0a1"
+                  },
+                  "strike": {
+                    "name": "Strike Unit",
+                    "photo": "strike-unit",
+                    "color": "#ff4f7b"
+                  },
+                  "crown": {
+                    "name": "Royal Order",
+                    "photo": "royal-order",
+                    "color": "#f5c542"
+                  },
+                  "rocket": {
+                    "name": "Orbit Squad",
+                    "photo": "orbit-squad",
+                    "color": "#5aa9ff"
+                  },
+                  "skull": {
+                    "name": "Dead Zone",
+                    "photo": "dead-zone",
+                    "color": "#e2e2ea"
+                  }
+                },
+                "matches": [
+                  {
+                    "id": "m1",
+                    "status": "past",
+                    "home": "ghost",
+                    "away": "night",
+                    "score": [
+                      5,
+                      3
+                    ],
+                    "date": "December 6, 2026",
+                    "time": "7:30 pm"
+                  },
+                  {
+                    "id": "m2",
+                    "status": "upcoming",
+                    "home": "blaze",
+                    "away": "volt",
+                    "score": null,
+                    "date": "January 9, 2027",
+                    "time": "6:00 pm"
+                  },
+                  {
+                    "id": "m3",
+                    "status": "past",
+                    "home": "iron",
+                    "away": "strike",
+                    "score": [
+                      8,
+                      9
+                    ],
+                    "date": "December 13, 2026",
+                    "time": "8:00 pm"
+                  },
+                  {
+                    "id": "m4",
+                    "status": "upcoming",
+                    "home": "crown",
+                    "away": "ghost",
+                    "score": null,
+                    "date": "January 16, 2027",
+                    "time": "7:00 pm"
+                  },
+                  {
+                    "id": "m5",
+                    "status": "past",
+                    "home": "rocket",
+                    "away": "skull",
+                    "score": [
+                      6,
+                      2
+                    ],
+                    "date": "December 18, 2026",
+                    "time": "9:00 pm"
+                  },
+                  {
+                    "id": "m6",
+                    "status": "upcoming",
+                    "home": "night",
+                    "away": "iron",
+                    "score": null,
+                    "date": "January 23, 2027",
+                    "time": "8:30 pm"
+                  }
+                ],
+                "title": "Compete in epic tournaments",
+                "more": "All tournaments",
+                "moreHref": "/esports/tournaments",
+                "href": "/watch",
+                "past": "Past",
+                "upcoming": "Upcoming",
+                "results": "View results",
+                "details": "Match details",
+                "score": "Score",
+                "to": "to",
+                "versus": "Versus",
+                "vs": "vs",
+                "letters": [
+                  "V",
+                  "S"
+                ]
+              },
+              "teamCrest": "team crest",
+              "pointsSuffix": "pts",
+              "storyLabels": {
+                "show": "Show",
+                "story": "Story",
+                "of": "of"
+              },
+              "AboutSections": {
+                "features": [
+                  {
+                    "icon": "MonitorSmartphone",
+                    "title": "PC, console and racing",
+                    "text": "Performance PCs, private console lounges and sim rigs under one roof."
+                  },
+                  {
+                    "icon": "UsersRound",
+                    "title": "Play with your squad",
+                    "text": "Choose side-by-side PC seats, a private console lounge or a group racing session."
+                  }
+                ],
+                "stats": [
+                  {
+                    "value": 12,
+                    "suffix": "K",
+                    "label": "Happy players"
+                  },
+                  {
+                    "value": 600,
+                    "suffix": "",
+                    "label": "Tournaments hosted"
+                  },
+                  {
+                    "value": 15,
+                    "suffix": "K",
+                    "label": "Matches played"
+                  },
+                  {
+                    "value": 80,
+                    "suffix": "",
+                    "label": "Gaming stations"
+                  }
+                ],
+                "pillars": [
+                  {
+                    "icon": "Gamepad2",
+                    "title": "Our mission",
+                    "text": "To give every player a comfortable, friendly place to play the games they love, with gear that never holds them back."
+                  },
+                  {
+                    "icon": "ShieldCheck",
+                    "title": "Our values",
+                    "text": "Fair play, a welcoming crew and clean, well-kept stations. Everyone is a regular here, from first-timers to league teams."
+                  },
+                  {
+                    "icon": "Cpu",
+                    "title": "Our promise",
+                    "text": "We keep our hardware up to date, run weekly events and help every new player get set up."
+                  }
+                ],
+                "team": [
+                  {
+                    "name": "Jun Park",
+                    "role": "Cafe Manager",
+                    "photo": "apex-jun"
+                  },
+                  {
+                    "name": "Marcus Reed",
+                    "role": "Head of Events & Tournaments",
+                    "photo": "combo-pilot"
+                  },
+                  {
+                    "name": "Priya Nair",
+                    "role": "Esports Coach",
+                    "photo": "pixel-rook"
+                  },
+                  {
+                    "name": "Sofia Alvarez",
+                    "role": "Community & Parties Lead",
+                    "photo": "violet-hex"
+                  }
+                ],
+                "introTitle": "About our gaming cafe",
+                "introText": "A gaming cafe built for players of every skill level. Drop in for a solo hour, meet your squad for practice or compete in a local tournament.",
+                "introImage": "/art/club-pc.webp",
+                "introAlt": "Monitors and gaming chairs at competitive PC stations",
+                "background": "/art/cafe-venue.webp",
+                "whoImage": "/art/cafe-stations.webp",
+                "whoAlt": "Illuminated gaming stations with monitors and headsets",
+                "whoTitle": "Who we",
+                "whoText": "A neighbourhood gaming cafe for every kind of player. Whether you’re a casual gamer or chasing ranked, we have the latest games, high-end stations and a crowd where you belong.",
+                "teamTitle": "Meet our team",
+                "whoAccent": "are",
+                "whoDetailImage": "/art/cafe-lounge.webp",
+                "whoDetailAlt": "Friends playing together on the lounge couch",
+                "whoActions": [
+                  {
+                    "label": "Book a station",
+                    "href": "/join",
+                    "style": "primary"
+                  },
+                  {
+                    "label": "See the gallery",
+                    "href": "/gallery",
+                    "style": "outline"
+                  }
+                ]
+              },
+              "CafeMenu": {
+                "menu": [
+                  {
+                    "icon": "Coffee",
+                    "title": "Coffee & tea",
+                    "items": [
+                      [
+                        "Flat white",
+                        "$4.50"
+                      ],
+                      [
+                        "Iced latte",
+                        "$5"
+                      ],
+                      [
+                        "Chai or matcha",
+                        "$4.80"
+                      ]
+                    ]
+                  },
+                  {
+                    "icon": "CupSoda",
+                    "title": "Cold drinks",
+                    "items": [
+                      [
+                        "Energy drinks",
+                        "$3.50"
+                      ],
+                      [
+                        "Fresh shakes",
+                        "$6"
+                      ],
+                      [
+                        "Soft drinks",
+                        "$2.50"
+                      ]
+                    ]
+                  },
+                  {
+                    "icon": "Pizza",
+                    "title": "Hot food",
+                    "items": [
+                      [
+                        "Stone-baked pizza",
+                        "$12"
+                      ],
+                      [
+                        "Loaded fries",
+                        "$7"
+                      ],
+                      [
+                        "Chicken wings (8)",
+                        "$9"
+                      ]
+                    ]
+                  },
+                  {
+                    "icon": "Sandwich",
+                    "title": "Quick bites",
+                    "items": [
+                      [
+                        "Toasted wraps",
+                        "$7.50"
+                      ],
+                      [
+                        "Nachos to share",
+                        "$8"
+                      ],
+                      [
+                        "Cookies & brownies",
+                        "$3"
+                      ]
+                    ]
+                  }
+                ],
+                "image": "/art/club-floor.webp",
+                "alt": "The cafe lounge with players at their stations",
+                "title": "Fuel up without leaving your seat",
+                "intro": "Order from the cafe bar or your station and we’ll bring it over. Spill-proof lids come with every drink."
+              },
+              "VenueSections": {
+                "kicker": "Play Zones",
+                "title": "Find your setup."
+              },
+              "ContactSection": {
+                "title": "Talk to the",
+                "accent": "Nexus crew",
+                "description": "Planning a party, entering a cup or just checking if a seat is free? Send us a message or call the front desk and we’ll help you get set up.",
+                "art": "contact-floor",
+                "phone": "Call the desk",
+                "email": "Email us",
+                "social": "Follow along",
+                "address": "Find the cafe",
+                "faqTitle": "Before you message us",
+                "faqIntro": "The questions we hear most at the front desk. Still stuck? Write to",
+                "faqCount": 6
+              },
+              "GalleryBrowser": {
+                "all": "All photos",
+                "title": "Take a look around",
+                "intro": "Pick an area, then open any photo for a closer look.",
+                "filter": "Filter photos by area",
+                "photo": "Photo",
+                "close": "Close",
+                "previous": "Previous photo",
+                "next": "Next photo",
+                "enlarge": "View larger",
+                "thumbs": "Choose a photo"
+              },
+              "CatalogSection": {
+                "label": "Browse games"
+              },
+              "GameDetails": {
+                "back": "Games",
+                "backHref": "/games",
+                "overview": "Game overview",
+                "zones": "PC zone · Console lounge"
+              },
+              "NewsSections": {
+                "list": "Blog posts",
+                "read": "Read article",
+                "backHref": "/blog",
+                "back": "Blog",
+                "related": "Related",
+                "title": "Plan your next game night.",
+                "gamesHref": "/games",
+                "games": "Game library",
+                "tournamentsHref": "/esports/tournaments",
+                "tournaments": "Tournaments",
+                "plannerHref": "/join",
+                "planner": "Session planner",
+                "more": "More from the Blog",
+                "contents": "In this article",
+                "glance": "At a glance",
+                "tips": "Quick checklist",
+                "readTime": "min read"
+              },
+              "PrivateEventFormats": {
+                "formats": [
+                  {
+                    "title": "Birthday party",
+                    "art": "cafe-lounge",
+                    "copy": "A private console lounge for up to 12 guests, two hours of games and a host who runs the rounds."
+                  },
+                  {
+                    "title": "Team social",
+                    "art": "cafe-stations",
+                    "copy": "Book a row of PCs side by side, mix newcomers with regular players and finish with a friendly match."
+                  },
+                  {
+                    "title": "Private tournament",
+                    "art": "cafe-events",
+                    "copy": "Your own bracket on the tournament floor with check-in, game rules, the big screen for finals and prizes at the end."
+                  }
+                ],
+                "title": "Party and group packages",
+                "description": "Pick a package, tell us your group size and date, and we’ll get the room and gaming stations ready.",
+                "href": "/join#reservation",
+                "book": "Book this package"
+              },
+              "RentalPlanner": {
+                "setups": [
+                  {
+                    "name": "Gaming PC",
+                    "art": "pc",
+                    "copy": "LAN nights and PC tournaments",
+                    "items": [
+                      "Desktop and display",
+                      "Keyboard, mouse and headset",
+                      "Power and display cables"
+                    ]
+                  },
+                  {
+                    "name": "Console Kit",
+                    "art": "console",
+                    "copy": "Private parties and local multiplayer",
+                    "items": [
+                      "Console and display",
+                      "Two controllers",
+                      "Power and HDMI cables"
+                    ]
+                  },
+                  {
+                    "name": "Racing Simulator",
+                    "art": "sim",
+                    "copy": "Time trials and racing events",
+                    "items": [
+                      "Cockpit seat and display",
+                      "Wheel and pedals",
+                      "Mounting frame and cables"
+                    ]
+                  }
+                ],
+                "briefTitle": "Nexus Arena rental brief",
+                "included": "Included:",
+                "disclaimer": "Planning document. Stock, delivery and pricing require confirmation.",
+                "filename": "nexus-rental-brief.txt",
+                "kicker": "Equipment",
+                "title": "Choose a rental setup.",
+                "contents": "What’s included",
+                "quantity": "Quantity",
+                "days": "Days",
+                "unit": "unit",
+                "units": "units",
+                "day": "day",
+                "daysPlural": "days",
+                "download": "Download brief",
+                "setup": "Setup",
+                "quantities": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  6,
+                  8,
+                  10,
+                  12
+                ],
+                "durations": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  6,
+                  7
+                ]
+              },
+              "PageIntro": {
+                "breadcrumb": "Breadcrumb",
+                "homeHref": "/",
+                "home": "Home"
+              },
+              "MatchDesk": {
+                "title": "On the big screen"
+              },
+              "blogPage": {
+                "metadata": {
+                  "title": "Blog",
+                  "description": "Gaming guides, tournament previews and group-session tips from Nexus Arena."
+                },
+                "title": "Blog",
+                "label": "Blog",
+                "description": "Guides for your first session, tactics to practice with your squad, and notes from the competition floor.",
+                "art": "blog-floor"
+              },
+              "watchPage": {
+                "metadata": {
+                  "title": "Watch Parties",
+                  "description": "Catch big matches, cafe cup finals and esports watch parties on our big screens."
+                },
+                "label": "Watch Parties",
+                "title": "Watch the big matches with us",
+                "description": "Watch local cup finals, pro league nights and esports matches on the arena’s big screens.",
+                "art": "cafe-events",
+                "sectionArt": "club-event",
+                "sectionTitle": "Play the next one yourself",
+                "text": "Every watch party is followed by open play on the tournament floor. Check the next cafe cup, sign up your team and take your turn on the big screen.",
+                "href": "/esports/tournaments",
+                "link": "See upcoming tournaments"
+              },
+              "privateEventsPage": {
+                "metadata": {
+                  "title": "Private Gaming Events",
+                  "description": "Plan a gaming birthday, team social or private esports bracket."
+                },
+                "label": "Private Events",
+                "title": "Get the group in the game.",
+                "description": "Choose a room and a format for your birthday, team social or private bracket.",
+                "art": "club-console",
+                "sectionArt": "club-event",
+                "alt": "Players competing side by side at an esports event",
+                "kicker": "RUN OF SHOW",
+                "sectionTitle": "Give each round room.",
+                "text": "Confirm the player count, decide who runs check-in and leave time for controller swaps or bracket delays.",
+                "href": "/faq",
+                "link": "Read the group FAQs"
+              },
+              "rentalsPage": {
+                "metadata": {
+                  "title": "Gaming Equipment Rentals",
+                  "description": "Compare PC, console and racing setups and export a rental planning brief."
+                },
+                "checks": [
+                  [
+                    "Room and power",
+                    "Record your floor layout, power outlets, network access and cable routes. Set aside room for players to queue and move around each station."
+                  ],
+                  [
+                    "Setup window",
+                    "Allow time before doors open to test displays, controllers, audio and all game accounts on the same network."
+                  ],
+                  [
+                    "Pickup and handover",
+                    "Write down the delivery window, return date and person responsible for checking off the equipment list."
+                  ]
+                ],
+                "label": "Rentals",
+                "title": "Take the setup with you.",
+                "description": "Compare PC, console and sim equipment for your own game night or event. Create a planning brief with equipment and quantities.",
+                "art": "rental-gear",
+                "kicker": "EVENT CHECKLIST",
+                "checklist": "Before equipment arrives",
+                "checklistDescription": "The planner creates a reference brief. Availability, delivery and pricing are subject to confirmation."
+              },
+              "galleryPage": {
+                "bookHref": "/join",
+                "book": "Book a station",
+                "partyHref": "/private-events",
+                "party": "Party packages"
+              },
+              "gamesPage": {
+                "bookHref": "/join",
+                "book": "Book a station",
+                "gearHref": "/gear",
+                "gear": "See our setup"
+              },
+              "Header": {
+                "close": "Close menu",
+                "open": "Open menu",
+                "navigation": "Main navigation",
+                "hide": "Hide",
+                "show": "Show",
+                "submenu": "submenu"
+              }
+            }
+          }
+        },
+        "NexusArenaContactData": {
+          "variants": {
+            "NexusArenaContactData": {
+              "status": "Open today",
+              "hoursShort": "10:00 – 02:00",
+              "openDaily": "Open daily · 10:00 – 02:00",
+              "addressShort": "Level 2, Nexus District",
+              "address": "123 Main St, New York, NY, USA",
+              "addressLines": [
+                "123 Main St, New York, NY, USA"
+              ],
+              "phone": "+1 (000) 000-0000",
+              "email": "info@xyz.com",
+              "hours": [
+                {
+                  "days": "Monday – Thursday",
+                  "time": "10:00 – 01:00"
+                },
+                {
+                  "days": "Friday",
+                  "time": "10:00 – 03:00"
+                },
+                {
+                  "days": "Saturday",
+                  "time": "09:00 – 03:00"
+                },
+                {
+                  "days": "Sunday",
+                  "time": "09:00 – 00:00"
+                }
+              ],
+              "socials": [
+                {
+                  "icon": "Discord",
+                  "label": "Discord",
+                  "href": "https://discord.com"
+                },
+                {
+                  "icon": "Twitch",
+                  "label": "Twitch",
+                  "href": "https://twitch.tv"
+                },
+                {
+                  "icon": "Instagram",
+                  "label": "Instagram",
+                  "href": "https://instagram.com"
+                },
+                {
+                  "icon": "X",
+                  "label": "X",
+                  "href": "https://x.com"
+                },
+                {
+                  "icon": "YouTube",
+                  "label": "YouTube",
+                  "href": "https://youtube.com"
+                }
+              ]
+            }
+          }
+        },
+        "NexusArenaUIData": {
+          "variants": {
+            "NexusArenaUIData": {
+              "skipLink": "Skip to content",
+              "notFound": {
+                "label": "404",
+                "title": "Page not found",
+                "art": "club-floor",
+                "description": "This address doesn’t match a page in Nexus Arena.",
+                "action": {
+                  "label": "Back to home",
+                  "href": "/"
+                }
+              },
+              "carousel": {
+                "pause": "Pause slideshow",
+                "play": "Play slideshow",
+                "previous": "Previous",
+                "next": "Next",
+                "select": "Select a slide"
+              },
+              "storiesCarouselLabel": "Player reviews",
+              "statsLabel": "Nexus Arena in numbers",
+              "demoPricing": "Demo pricing, nothing is charged."
+            }
+          }
+        },
+        "NexusArenaFormsData": {
+          "variants": {
+            "NexusArenaFormsData": {
+              "contact": {
+                "title": "Send a message",
+                "name": {
+                  "label": "Name",
+                  "placeholder": "Your name"
+                },
+                "email": {
+                  "label": "Email",
+                  "placeholder": "Email address"
+                },
+                "phone": {
+                  "label": "Phone number",
+                  "placeholder": "Phone number (optional)"
+                },
+                "subject": {
+                  "label": "Subject",
+                  "placeholder": "What’s it about?"
+                },
+                "message": {
+                  "label": "Message",
+                  "placeholder": "Tell us what you’re planning…"
+                },
+                "submit": "Send message",
+                "success": "Thanks! Your message is saved on this device. For a quick answer, call or email the front desk."
+              },
+              "planner": {
+                "kicker": "SESSION PLANNER",
+                "title": "Set up your visit",
+                "description": "Pick a station, a time and your squad size. Your booking details are kept on this device; call or email the front desk to lock in the slot.",
+                "steps": [
+                  "Choose your setup",
+                  "Pick a time",
+                  "Bring the squad"
+                ],
+                "date": "Visit date",
+                "time": "Start time",
+                "durationLabel": "Session length",
+                "hourUnit": "h",
+                "durations": [
+                  "1 hour",
+                  "2 hours",
+                  "3 hours",
+                  "4 hours"
+                ],
+                "defaultDuration": "2 hours",
+                "maxPlayers": 16,
+                "addPlayer": "Add a player",
+                "removePlayer": "Remove a player",
+                "player": "player",
+                "players": "players",
+                "summaryKicker": "YOUR SESSION",
+                "summaryDate": "Date",
+                "summaryTime": "Start · length",
+                "summaryPlayers": "Players",
+                "notSet": "Not set",
+                "totalLabel": "Estimated total",
+                "submit": "Save my booking",
+                "pastError": "Choose a date and time in the future.",
+                "success": "Your booking details are saved. Show them at the front desk or call us to confirm.",
+                "savedTitle": "Your booking",
+                "at": "at"
+              },
+              "profile": {
+                "kicker": "04 · JOIN THE CLUB",
+                "title": "Create your player card",
+                "description": "Pick a handle and your favourite way to play, then show your card at the front desk to start a membership. Saved on this device only.",
+                "handle": {
+                  "label": "Display name",
+                  "placeholder": "e.g. PixelRook"
+                },
+                "genreLabel": "Favourite genre",
+                "platformLabel": "Main platform",
+                "platforms": [
+                  "PC",
+                  "Console",
+                  "Sim racing"
+                ],
+                "submit": "Save profile",
+                "tooShort": "Enter a display name with at least 3 characters.",
+                "savedPrefix": "Profile saved for",
+                "card": {
+                  "rank": "ROOKIE",
+                  "club": "NEXUS CLUB",
+                  "fallbackHandle": "YourHandle",
+                  "stats": [
+                    {
+                      "value": "0",
+                      "label": "Sessions"
+                    },
+                    {
+                      "value": "0",
+                      "label": "Cups"
+                    },
+                    {
+                      "value": "Lv 1",
+                      "label": "Level"
+                    }
+                  ],
+                  "memberSince": "Member since 2026"
+                }
+              }
+            }
+          }
+        },
+        "NexusArenaMetadataExtrasData": {
+          "variants": {
+            "NexusArenaMetadataExtrasData": {
+              "siteName": "Nexus Arena",
+              "icon": "/nexus.webp",
+              "brand": {
+                "homeHref": "/",
+                "homeLabel": "Nexus Arena home",
+                "logo": {
+                  "src": "/art/Nexus-Arena-Logo.webp",
+                  "alt": "Nexus Arena",
+                  "width": 960,
+                  "height": 320
+                }
+              }
+            }
+          }
+        },
+        "NexusArenaPageData": {
+          "variants": {
+            "NexusArenaPageData": {
+              "about": {
+                "seo": {
+                  "title": "The Venue",
+                  "description": "Performance PCs, private console lounges and sim racing rigs, all under one roof and open late every day."
+                },
+                "banner": {
+                  "label": "About",
+                  "title": "Your local gaming cafe",
+                  "description": "Performance PCs, private console lounges and sim racing rigs, all under one roof and open late every day.",
+                  "art": "cafe-venue"
+                }
+              },
+              "community": {
+                "seo": {
+                  "title": "Membership",
+                  "description": "From a quick drop-in to a monthly pass, pick the plan that fits how often you visit the cafe."
+                },
+                "banner": {
+                  "label": "Membership",
+                  "title": "Play more, pay less",
+                  "description": "From a quick drop-in to a monthly pass, pick the plan that fits how often you visit the cafe.",
+                  "art": "cafe-lounge"
+                },
+                "pricingTitle": "Membership Plans"
+              },
+              "contact": {
+                "seo": {
+                  "title": "Contact",
+                  "description": "Call, email or message the Nexus Arena front desk about bookings, parties, tournaments and opening hours."
+                },
+                "banner": {
+                  "label": "Contact",
+                  "title": "Talk to the Nexus crew",
+                  "description": "Call, email or message the Nexus Arena front desk about bookings, parties, tournaments and opening hours.",
+                  "art": "contact-floor"
+                }
+              },
+              "esports": {
+                "seo": {
+                  "title": "Esports",
+                  "description": "Weekly in-house cups, league nights and big-screen finals on our tournament floor. Walk in, sign up and play."
+                },
+                "banner": {
+                  "label": "Esports",
+                  "title": "Compete at the cafe",
+                  "description": "Weekly in-house cups, league nights and big-screen finals on our tournament floor. Walk in, sign up and play.",
+                  "art": "cafe-events"
+                }
+              },
+              "faq": {
+                "seo": {
+                  "title": "Frequently Asked Questions",
+                  "description": "Opening hours, prices, age rules, bringing your own gear and how bookings work."
+                },
+                "banner": {
+                  "label": "FAQ",
+                  "title": "Good to know before you visit",
+                  "description": "Opening hours, prices, age rules, bringing your own gear and how bookings work.",
+                  "art": "cafe-stations"
+                }
+              },
+              "games": {
+                "seo": {
+                  "title": "Game Library",
+                  "description": "Browse what’s installed on our PCs, consoles and racing rigs, then book the station that runs your pick."
+                },
+                "banner": {
+                  "label": "Games",
+                  "title": "Games on our stations",
+                  "description": "Browse what’s installed on our PCs, consoles and racing rigs, then book the station that runs your pick.",
+                  "art": "game-library"
+                }
+              },
+              "gear": {
+                "seo": {
+                  "title": "Gaming Gear",
+                  "description": "The monitors, peripherals, controllers and racing rigs waiting at every station, with tips to get comfortable fast."
+                },
+                "banner": {
+                  "label": "Gear",
+                  "title": "Inside our setup",
+                  "description": "The monitors, peripherals, controllers and racing rigs waiting at every station, with tips to get comfortable fast.",
+                  "art": "cafe-gear"
+                }
+              },
+              "join": {
+                "seo": {
+                  "title": "Reserve a Station",
+                  "description": "Pick a station, choose your group size and time slot, and see the price before you send your booking request."
+                },
+                "banner": {
+                  "label": "Booking",
+                  "title": "Book your station",
+                  "description": "Pick a station, choose your group size and time slot, and see the price before you send your booking request.",
+                  "art": "cafe-stations"
+                },
+                "pricingTitle": "Save with a pass"
+              },
+              "news": {
+                "seo": {
+                  "title": "Journal",
+                  "description": "Play guides, practice tips and tournament previews from the team at the cafe."
+                },
+                "banner": {
+                  "label": "NEXUS JOURNAL",
+                  "title": "Notes from the floor.",
+                  "description": "Play guides, practice tips and tournament previews from the team at the cafe.",
+                  "art": "blog-floor"
+                }
+              },
+              "testimonials": {
+                "seo": {
+                  "title": "Player Stories",
+                  "description": "Regulars, families and squads share how their nights at the cafe played out."
+                },
+                "banner": {
+                  "label": "Reviews",
+                  "title": "What our players say",
+                  "description": "Regulars, families and squads share how their nights at the cafe played out.",
+                  "art": "cafe-lounge"
+                }
+              },
+              "teams": {
+                "seo": {
+                  "title": "Teams",
+                  "description": "Meet the squads who practise at the cafe every week and fly our colours at local tournaments."
+                },
+                "banner": {
+                  "label": "Teams",
+                  "title": "Our house teams",
+                  "description": "Meet the squads who practise at the cafe every week and fly our colours at local tournaments.",
+                  "art": "club-event"
+                }
+              },
+              "leaderboard": {
+                "seo": {
+                  "title": "Leaderboard",
+                  "description": "Compare teams by wins, points and region throughout the season."
+                },
+                "banner": {
+                  "label": "Leaderboard",
+                  "title": "Season standings.",
+                  "description": "Compare teams by wins, points and region throughout the season.",
+                  "art": "club-event"
+                }
+              },
+              "schedule": {
+                "seo": {
+                  "title": "Schedule",
+                  "description": "Find the next tournament date and work out when to bring your squad."
+                },
+                "banner": {
+                  "label": "Schedule",
+                  "title": "The event calendar.",
+                  "description": "Find the next tournament date and work out when to bring your squad.",
+                  "art": "club-floor"
+                }
+              },
+              "tournaments": {
+                "seo": {
+                  "title": "Tournaments",
+                  "description": "See dates, formats and prizes for our in-house cups, then sign your team up at the front desk or online."
+                },
+                "banner": {
+                  "label": "Tournaments",
+                  "title": "Upcoming cafe tournaments",
+                  "description": "See dates, formats and prizes for our in-house cups, then sign your team up at the front desk or online.",
+                  "art": "cafe-events"
+                }
+              },
+              "gallery": {
+                "seo": {
+                  "title": "Gallery",
+                  "description": "Photos of our PC zone, console lounges, sim racing bay and tournament nights."
+                },
+                "banner": {
+                  "label": "Gallery",
+                  "title": "Inside the cafe",
+                  "description": "Take a look around our PC zone, console lounges, sim racing bay and tournament nights before your first visit.",
+                  "art": "cafe-venue"
+                }
+              }
             }
           }
         }

@@ -4,16 +4,17 @@ const category = data.categories.NexusArena;
 const templateData = category.sections;
 
 /* ---------- Common ---------- */
-export const InnerContent = data.common.InnerContent;
-export const SiteData = data.common.Metadata;
-export const ContactInfo = data.common.Contact;
+export const InnerContent = templateData.NexusArenaInnerContentData.variants.NexusArenaInnerContentData;
+const metadataExtras = templateData.NexusArenaMetadataExtrasData.variants.NexusArenaMetadataExtrasData;
+export const SiteData = { ...data.common.Metadata, ...metadataExtras, lang: data.common.Metadata.language };
+export const ContactInfo = templateData.NexusArenaContactData.variants.NexusArenaContactData;
 export const HeaderData = data.common.Header.variants.NexusArenaHeader1;
 export const FooterData = data.common.Footer.variants.NexusArenaFooter1;
-export const UiData = data.common.UI;
-export const FormsData = data.common.Forms;
+export const UiData = templateData.NexusArenaUIData.variants.NexusArenaUIData;
+export const FormsData = templateData.NexusArenaFormsData.variants.NexusArenaFormsData;
 
 /* ---------- Pages ---------- */
-export const PageData = category.templateComponents["template-1"].pages;
+export const PageData = templateData.NexusArenaPageData.variants.NexusArenaPageData;
 
 /* ---------- Sections ---------- */
 export const HeroData = templateData.HomeHero.variants.NexusArenaHomeHero1;
@@ -54,15 +55,16 @@ export type HeaderDataType = typeof HeaderData;
 export type FooterDataType = typeof FooterData;
 export type UiDataType = typeof UiData;
 export type FormsType = typeof FormsData;
+type PageLayouts = (typeof category)["templateComponents"]["template-1"]["pages"];
 type Pages = typeof PageData;
-/** Every entry in pages, including ones without their own banner (home, detail pages). */
-export type AnyPageKey = keyof Pages;
-/** Pages that have seo and a banner: the ones PageBanner and pageMetadata accept. */
-export type PageKey = { [K in AnyPageKey]: Pages[K] extends { seo: unknown; banner: unknown } ? K : never }[AnyPageKey];
+/** Layout entries include the home page and generated detail routes. */
+export type AnyPageKey = keyof PageLayouts;
+/** Pages with their own SEO and banner content. */
+export type PageKey = keyof Pages;
 export type PageEntry = Pages[PageKey];
 export type PageBanner = PageEntry["banner"];
 /** The section list each page declares, e.g. { key: "Games", component: "NexusArenaGames1" }. */
-export type PageComponent = Pages[AnyPageKey]["components"][number];
+export type PageComponent = PageLayouts[AnyPageKey]["components"][number];
 
 export type HeroDataType = typeof HeroData;
 export type HeroSlide = HeroDataType["slides"][number];
@@ -95,5 +97,5 @@ export const teams = TeamsData.items;
 export const articles = ArticlesData.items;
 export const playerStories = TestimonialData.items;
 export const gameGenres = Array.from(new Set(games.map(game => game.genre)));
-export const getPage = <K extends AnyPageKey>(key: K): Pages[K] => PageData[key];
+export const getPage = <K extends PageKey>(key: K): Pages[K] => PageData[key];
 export const pageMetadata = (key: PageKey) => PageData[key].seo;

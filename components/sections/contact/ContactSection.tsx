@@ -1,32 +1,51 @@
-import Link from "next/link";
-import { ArrowUpRight, Clock3, Mail, MapPin, Phone } from "lucide-react";
-import { ContactInfo } from "@/types/template.type";
+import Image from "next/image";
+import { MapPin, Plus } from "lucide-react";
+import { ContactInfo, FaqData, InnerContent } from "@/types/template.type";
+import Icon from "@/components/ui/Icon";
 import ContactForm from "./ContactForm";
-import { InnerContent } from "@/types/template.type";
 
 const content = InnerContent.ContactSection;
-
-const firstVisit = content.firstVisit;
+const questions = FaqData.groups.flatMap(group => group.items).slice(0, content.faqCount);
 
 export default function ContactSection() {
-  const { address, phone, email, hours } = ContactInfo;
-  return <>
-    <section className="subsection three-grid" aria-label={content.checklist}>
-      {firstVisit.map(([title, copy, href]) => <article key={title} className="info-card"><h3>{title}</h3><p>{copy}</p><Link className="text-link" href={href}>{content.learnMore} <ArrowUpRight size={16}/><span className="sr-only">: {title}</span></Link></article>)}
-    </section>
-    <section className="subsection contact-layout" aria-label={content.contactLabel}>
-      <div className="info-card contact-details">
-        <h2>{content.title}</h2>
-        <ul className="nx-contact-list">
-          <li><MapPin size={20}/><span>{address}</span></li>
-          <li><Phone size={20}/><a href={`tel:${phone.replace(/[^+\d]/g, "")}`}>{phone}</a></li>
-          <li><Mail size={20}/><a href={`mailto:${email}`}>{email}</a></li>
-        </ul>
-        <h3><Clock3 size={20}/> {content.hours}</h3>
-        <dl className="contact-hours">{hours.map(({ days, time }) => <div key={days}><dt>{days}</dt><dd>{time}</dd></div>)}</dl>
-        <div className="flex flex-wrap gap-3"><Link className="button button-outline" href={content.packagesHref}>{content.packages}</Link><Link className="button button-outline" href={content.bookHref}>{content.book}</Link></div>
+  const { address, phone, email, hours, socials } = ContactInfo;
+  return <div className="ct-page">
+    <section className="ct-hero" aria-labelledby="contact-title">
+      <Image className="ct-hero-bg" src={`/art/${content.art}.webp`} alt="" fill preload quality={92} sizes="100vw"/>
+      <div className="shell">
+        <header className="ct-head">
+          <h1 id="contact-title">{content.title} <span>{content.accent}</span></h1>
+          <p>{content.description}</p>
+        </header>
+        <div className="ct-grid">
+          <ContactForm/>
+          <div className="ct-cards">
+            <div className="ct-panel ct-card"><h2>{content.phone}</h2><a href={`tel:${phone.replace(/[^+\d]/g, "")}`}>{phone}</a></div>
+            <div className="ct-panel ct-card"><h2>{content.email}</h2><a href={`mailto:${email}`}>{email}</a></div>
+            <div className="ct-panel ct-card"><h2>{content.social}</h2>
+              <div className="nx-socials">{socials.map(({ icon, label, href }) =>
+                <a key={label} href={href} target="_blank" rel="noreferrer" aria-label={label}><Icon name={icon} size={17}/></a>)}</div>
+            </div>
+          </div>
+          <div className="ct-panel ct-visit">
+            <p><MapPin size={22}/><span><strong>{content.address}</strong>{address}</span></p>
+            <dl>{hours.map(({ days, time }) => <div key={days}><dt>{days}</dt><dd>{time}</dd></div>)}</dl>
+          </div>
+        </div>
       </div>
-      <ContactForm/>
     </section>
-  </>;
+
+    <section className="shell ct-faq" aria-labelledby="contact-faq-title">
+      <header className="ct-head">
+        <h2 id="contact-faq-title">{content.faqTitle}</h2>
+        <p>{content.faqIntro} <a href={`mailto:${email}`}>{email}</a>.</p>
+      </header>
+      <div className="ct-faq-list">{questions.map(({ question, answer }, index) =>
+        <details key={question} name="contact-faq" open={index === 0}>
+          <summary><h3>{question}</h3><Plus size={22} aria-hidden="true"/></summary>
+          <p>{answer}</p>
+        </details>)}
+      </div>
+    </section>
+  </div>;
 }

@@ -6,9 +6,20 @@ import Brand from "./Brand";
 import { BackToTop } from "./FooterClient";
 
 export default function Footer() {
-  const { groups, description, copyright, backToTop, cta } = FooterData;
-  return <footer className="site-footer nx-footer">
-    <Image className="nx-footer-bg" src={`/art/${cta.image}.webp`} alt="" fill sizes="100vw" quality={92}/>
+  const { groups, description, copyright, backToTop, cta, background } = FooterData;
+  return <><section className="shell nx-footer-cta" aria-labelledby="footer-cta-title">
+    <div className="nx-footer-cta-copy">
+      <h2 id="footer-cta-title">{cta.title} <span>{cta.accent}</span></h2>
+      <p>{cta.description}</p>
+      <div>
+        <Link className="button button-primary" href={cta.primary.href}>{cta.primary.label}</Link>
+        <Link className="button button-outline" href={cta.secondary.href}>{cta.secondary.label}</Link>
+      </div>
+    </div>
+    <div className="nx-footer-cta-photo"><Image src={`/art/${cta.image}.webp`} alt={cta.imageAlt} fill quality={92} sizes="(max-width: 860px) 94vw, 730px"/></div>
+  </section>
+  <footer className="site-footer nx-footer">
+    <Image className="nx-footer-bg" src={`/art/${background}.webp`} alt="" fill sizes="100vw" quality={92}/>
     <div className="shell">
       <div className="nx-footer-top">
         <div className="nx-footer-about">
@@ -30,5 +41,5 @@ export default function Footer() {
         <BackToTop label={backToTop}/>
       </div>
     </div>
-  </footer>;
+  </footer></>;
 }
