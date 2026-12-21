@@ -8,7 +8,7 @@ import Testimonials from "@/components/sections/home/Testimonials";
 import { LiveStreamSection, SponsorsSection, TickerSection } from "@/components/sections/home/ArenaSections";
 
 export default function Home() {
-  return <>
+  return <div className="home-page">
     <HeroSection />
     <ExperiencesSection />
     <CommunitySection />
@@ -19,5 +19,5 @@ export default function Home() {
     <SponsorsSection />
     <BlogPreview />
     <TickerSection />
-  </>;
+  </div>;
 }

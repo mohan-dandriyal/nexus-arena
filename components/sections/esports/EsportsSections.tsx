@@ -1,7 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
-import { ArrowUpRight, CalendarDays, Flag, Trophy } from "lucide-react";
-import { events, EventsData, teams, TeamsData } from "@/types/template.type";
+import { ArrowUpRight, CalendarDays, Trophy } from "lucide-react";
+import { InnerContent, events, EventsData, teams, TeamsData } from "@/types/template.type";
 import type { Event } from "@/types/template.type";
 import PageIntro from "../shared/PageIntro";
 import Icon from "@/components/ui/Icon";
@@ -11,7 +11,7 @@ import EventInterest from "./EventInterest";
 const { labels, hubLinks } = EventsData;
 
 export function EventList() {
-  return <section className="subsection nx-tour-grid" aria-label={labels.listLabel}>
+  return <section className="nx-tour-grid" aria-label={labels.listLabel}>
     {events.map(event => <article key={event.slug} className="nx-tour-card">
       <div className="nx-tour-photo">
         <Image src={`/art/${event.art}.webp`} alt="" fill quality={92} sizes="(max-width: 700px) 94vw, (max-width: 1050px) 46vw, 420px"/>
@@ -21,7 +21,7 @@ export function EventList() {
         <p className="nx-tour-date"><CalendarDays size={16}/>{event.date}</p>
         <h3>{event.title}</h3>
         <p>{event.game} · {event.format}</p>
-        <Link href={`/esports/tournaments/${event.slug}`} className="nx-watch">Event details <ArrowUpRight size={18}/></Link>
+        <Link href={`/esports/tournaments/${event.slug}`} className="nx-watch">{labels.detailsLink} <ArrowUpRight size={18}/></Link>
       </div>
     </article>)}
   </section>;
@@ -34,9 +34,13 @@ export function EventDetails({ event }: { event: Event }) {
   return <>
     <PageIntro title={event.title} description={event.description} label={event.game} art={event.art} back={labels.back}/>
     <section className="subsection two-grid">
-      <div className="info-card"><h2>{labels.infoTitle}</h2><p className="icon-row"><CalendarDays size={18}/>{event.date}</p><p className="icon-row"><Flag size={18}/>{event.format}</p><p className="icon-row"><Trophy size={18}/>{event.prize} {labels.prizeSuffix}</p></div>
+      <div className="info-card">
+        <h2>{labels.infoTitle}</h2>
+        <p className="icon-row"><CalendarDays size={18}/>{event.date}</p>
+      </div>
       <div className="info-card"><h2>{labels.saveTitle}</h2><p>{labels.saveCopy}</p><EventInterest slug={event.slug} saveLabel={labels.save} savedLabel={labels.saved}/></div>
     </section>
+
     <EventGuide event={event}/>
   </>;
 }
@@ -45,12 +49,12 @@ const teamPhoto = (name: string) => name.toLowerCase().replace(/\s+/g, "-");
 
 export function TeamsSection() {
   return <section className="subsection nx-team-grid" aria-label={TeamsData.ariaLabel}>{teams.map((team, index) => <article className="nx-team-card" key={team.name}>
-    <div className="nx-team-photo"><Image src={`/home/matches/${teamPhoto(team.name)}.webp`} alt={`${team.name} team crest`} fill quality={92} sizes="(max-width: 700px) 40vw, 200px"/></div>
+    <div className="nx-team-photo"><Image src={`/home/matches/${teamPhoto(team.name)}.webp`} alt={`${team.name} ${InnerContent.teamCrest}`} fill quality={92} sizes="(max-width: 700px) 40vw, 200px"/></div>
     <div>
       <span className="nx-badge">#{index + 1} · {team.region}</span>
       <h3>{team.name}</h3>
       <p>{team.style}</p>
-      <p className="nx-team-wins"><Trophy size={16}/>{team.wins} {TeamsData.winsSuffix} · {team.points.toLocaleString("en-US")} pts</p>
+      <p className="nx-team-wins"><Trophy size={16}/>{team.wins} {TeamsData.winsSuffix} · {team.points.toLocaleString("en-US")} {InnerContent.pointsSuffix}</p>
     </div>
   </article>)}</section>;
 }

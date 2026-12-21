@@ -6,6 +6,9 @@ import { useState } from "react";
 import { ChevronDown, Menu, X } from "lucide-react";
 import Brand from "./Brand";
 import { HeaderData } from "@/types/template.type";
+import { InnerContent } from "@/types/template.type";
+
+const content = InnerContent.Header;
 
 type NavLink = { title: string; href: string };
 type NavItem = NavLink & { children?: readonly NavLink[] };
@@ -45,7 +48,7 @@ function BorderLine({ notchWidth, slope, className }: BorderLineProps) {
         fill="none"
         className="absolute left-1/2 top-0 max-w-none -translate-x-1/2"
       >
-        <path d={`M${left} 0V.5${notch}V0Z`} fill="#081321" />
+        <path d={`M${left} 0V.5${notch}V0Z`} fill="#000000" />
         <path d={line} stroke="#315d88" strokeWidth="1.25" />
         <g className="motion-reduce:hidden" stroke="#68bdff" strokeLinejoin="round">
           {LIGHT_LAYERS.map(({ length, width, opacity }) => (
@@ -92,12 +95,12 @@ export default function Header() {
   return (
     <header className="absolute inset-x-0 top-0 z-50 text-white [font-family:var(--font-orbitron)]">
       {/* Top bar */}
-      <div className="relative h-[57px] border-t border-[#315d88] bg-[#081321]">
+      <div className="relative h-[57px] border-t border-[#315d88] bg-[#000000]">
         <div className="shell flex h-full items-center justify-end">
           <button
             className={`inline-flex cursor-pointer p-2 text-white xl:hidden ${focusRing}`}
             type="button"
-            aria-label={open ? "Close menu" : "Open menu"}
+            aria-label={open ? content.close : content.open}
             aria-controls="main-menu"
             aria-expanded={open}
             onClick={() => (open ? close() : setOpenPath(pathname))}
@@ -113,7 +116,7 @@ export default function Header() {
 
       {/* Logo */}
       <div className="pointer-events-none absolute left-1/2 top-0 z-20 h-[94px] w-[220px] -translate-x-1/2 xl:w-[312px]">
-        <div className="relative flex h-full items-center justify-center px-[26px] text-[28px] font-semibold leading-none text-[#68bdff] xl:px-[34px] xl:text-[38px] [&>*]:pointer-events-auto">
+        <div className="relative flex h-full items-center justify-center px-[26px] xl:px-[34px] [&>*]:pointer-events-auto">
           <Brand />
         </div>
       </div>
@@ -121,8 +124,8 @@ export default function Header() {
       {/* Navigation */}
       <nav
         id="main-menu"
-        aria-label="Main navigation"
-        className={`grid transition-[grid-template-rows,opacity,visibility] duration-300 ease-out motion-reduce:transition-none ${open ? "visible grid-rows-[1fr] opacity-100" : "invisible grid-rows-[0fr] opacity-0"} border-b border-[#315d88] bg-[#081321] xl:visible xl:block xl:border-b-0 xl:opacity-100 xl:transition-none xl:bg-transparent xl:bg-[linear-gradient(rgba(8,19,33,0.55),transparent)]`}
+        aria-label={content.navigation}
+        className={`grid transition-[grid-template-rows,opacity,visibility] duration-300 ease-out motion-reduce:transition-none ${open ? "visible grid-rows-[1fr] opacity-100" : "invisible grid-rows-[0fr] opacity-0"} border-b border-[#315d88] bg-[#000000] xl:visible xl:block xl:border-b-0 xl:opacity-100 xl:transition-none xl:bg-transparent xl:bg-[linear-gradient(rgba(0,0,0,0.65),transparent)]`}
       >
         {/* Clips the menu while it slides, scrolls when it is taller than the screen */}
         <div className="max-h-[calc(100dvh-57px)] min-h-0 overflow-y-auto overscroll-contain xl:max-h-none xl:overflow-visible">
@@ -163,7 +166,7 @@ export default function Header() {
                       {item.children?.length ? (
                         <button
                           type="button"
-                          aria-label={`${expanded ? "Hide" : "Show"} ${item.title} submenu`}
+                          aria-label={`${expanded ? content.hide : content.show} ${item.title} ${content.submenu}`}
                           aria-controls={submenuId}
                           aria-expanded={expanded}
                           onClick={() => setOpenSubmenu(expanded ? null : item.href)}
@@ -183,7 +186,7 @@ export default function Header() {
                           className={`grid transition-[grid-template-rows,opacity,visibility] duration-300 ease-out motion-reduce:transition-none ${expanded ? "visible grid-rows-[1fr] opacity-100" : "invisible grid-rows-[0fr] opacity-0"} xl:contents`}
                         >
                           <ul
-                            className={`min-h-0 overflow-hidden xl:overflow-visible xl:invisible xl:absolute xl:top-full xl:min-w-[210px] xl:translate-y-2 xl:border xl:border-[#315d88] xl:bg-[#081321] xl:py-2.5 xl:opacity-0 xl:transition-all xl:duration-200 xl:group-focus-within/item:visible xl:group-focus-within/item:translate-y-0 xl:group-focus-within/item:opacity-100 xl:group-hover/item:visible xl:group-hover/item:translate-y-0 xl:group-hover/item:opacity-100 ${alignRight ? "xl:right-0" : "xl:left-0"}`}
+                            className={`min-h-0 overflow-hidden xl:overflow-visible xl:invisible xl:absolute xl:top-full xl:min-w-[210px] xl:translate-y-2 xl:border xl:border-[#315d88] xl:bg-[#000000] xl:py-2.5 xl:opacity-0 xl:transition-all xl:duration-200 xl:group-focus-within/item:visible xl:group-focus-within/item:translate-y-0 xl:group-focus-within/item:opacity-100 xl:group-hover/item:visible xl:group-hover/item:translate-y-0 xl:group-hover/item:opacity-100 ${alignRight ? "xl:right-0" : "xl:left-0"}`}
                           >
                             {item.children.map(child => (
                               <li key={child.href} className="last:pb-3 xl:last:pb-0">

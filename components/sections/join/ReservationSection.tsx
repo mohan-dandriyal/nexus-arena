@@ -98,11 +98,11 @@ function Planner({ saved }: { saved: Session | null }) {
         <span className="eyebrow">{t.summaryKicker}</span>
         <ul>
           <li><CalendarDays size={16}/><span>{t.summaryDate}</span><b>{date || t.notSet}</b></li>
-          <li><Clock3 size={16}/><span>{t.summaryTime}</span><b>{time || "--:--"} · {duration}</b></li>
+          <li><Clock3 size={16}/><span>{t.summaryTime}</span><b>{time || t.notSet} · {duration}</b></li>
           <li><UsersRound size={16}/><span>{t.summaryPlayers}</span><b>{players}</b></li>
         </ul>
         <div className="summary-total"><span>{t.totalLabel}</span><motion.strong key={total} initial={{ y: 8, opacity: 0 }} animate={{ y: 0, opacity: 1 }}>${total}</motion.strong></div>
-        <small>${selected.rate} {selected.unit} × {hours} h{selected.perPlayer ? ` × ${players}` : ""}. {UiData.demoPricing}</small>
+        <small>${selected.rate} {selected.unit} × {hours} {t.hourUnit}{selected.perPlayer ? ` × ${players}` : ""}. {UiData.demoPricing}</small>
         <button type="submit" className="button button-primary">{t.submit} <ArrowUpRight size={15}/></button>
         {message && <p className={`form-status ${message.ok ? "" : "is-error"}`} role="status">{message.ok && <Check size={17}/>} {message.text}</p>}
         {saved && <div className="reservation-summary"><strong>{t.savedTitle}</strong><span>{saved.station} · {saved.players} {saved.players === "1" ? t.player : t.players}</span><span>{saved.date} {t.at} {saved.time} · {saved.duration}</span></div>}

@@ -7,7 +7,7 @@
 
 @theme {
   --color-arena-blue: #68bdff;
-  --color-night: #0a121f;
+  --color-night: #000000;
 }
 
 :root {
@@ -17,11 +17,11 @@
   --edge: #29405e;
   --accent: var(--color-arena-blue);
   --accent-strong: #bae2ff;
-  --surface: #111f31;
+  --surface: #11151b;
   --display: var(--font-oxanium, "Arial Narrow"), sans-serif;
 }
 
-body { margin: 0; background: #0a121f; color: var(--ink); font: 500 16px/1.7 "Manrope", "Segoe UI", sans-serif; }
+body { margin: 0; background: var(--color-night); color: var(--ink); font: 500 16px/1.7 "Manrope", "Segoe UI", sans-serif; }
 a, button, input, select { -webkit-tap-highlight-color: transparent; }
 button { cursor: pointer; }
 button:disabled { cursor: default; opacity: .45; }
@@ -47,7 +47,7 @@ button:disabled { cursor: default; opacity: .45; }
 .eyebrow-line::before { content: ""; display: block; width: 29px; height: 1px; background: #68bdff; flex: 0 0 29px; }
 
 .cafe-section { margin-top: clamp(48px,6vw,84px); }
-.section-heading { display: flex; align-items: end; justify-content: space-between; gap: 24px; margin-bottom: 20px; }
+.section-heading { display: flex; align-items: end; justify-content: space-between; gap: 24px; margin-bottom: 16px; }
 .section-heading h2, .editorial-copy h2, .cafe-event h2, .cafe-visit h2, .inner-heading { font: 700 clamp(40px,4.8vw,68px)/.9 var(--display); letter-spacing: -.025em; margin: 9px 0 11px; }
 .section-heading p, .editorial-copy p, .cafe-visit p { color: var(--muted); max-width: 525px; }
 .experience-grid, .game-grid, .three-grid, .two-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 18px; }

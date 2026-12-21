@@ -6,9 +6,9 @@ import Brand from "./Brand";
 import { BackToTop } from "./FooterClient";
 
 export default function Footer() {
-  const { groups, description, copyright, backToTop } = FooterData;
+  const { groups, description, copyright, backToTop, cta } = FooterData;
   return <footer className="site-footer nx-footer">
-    <Image className="nx-footer-bg" src="/art/arena-hero.webp" alt="" fill sizes="100vw" quality={92}/>
+    <Image className="nx-footer-bg" src={`/art/${cta.image}.webp`} alt="" fill sizes="100vw" quality={92}/>
     <div className="shell">
       <div className="nx-footer-top">
         <div className="nx-footer-about">

@@ -44,7 +44,7 @@
 }
 
 .club-hero::after {
-  background: radial-gradient(ellipse 70% 65% at 50% 50%, #08162873, #081628b3 100%), linear-gradient(180deg, #071320b3, transparent 25%);
+  background: radial-gradient(ellipse 70% 65% at 50% 50%, #08162866, #08162880 100%), linear-gradient(180deg, #071320b3, transparent 25%);
 }
 
 .club-hero .club-cover {
@@ -96,7 +96,7 @@
 .venue-header.site-header {
   position     : relative;
   top          : auto;
-  background   : #081321;
+  background   : var(--color-night);
   border-bottom: 1px solid #35506b;
   box-shadow   : none;
 }
@@ -109,27 +109,13 @@
   gap            : 15px;
 }
 
-.venue-brand {
-  display       : inline-flex;
-  align-items   : center;
-  gap           : 8px;
-  font          : 700 25px/.9 var(--display);
-  letter-spacing: .06em;
-}
+.venue-brand { max-width: 100%; }
+.venue-brand-image { display: block; width: 100%; height: auto; }
+.venue-brand-header { width: 164px; }
+.venue-brand-footer { width: 196px; }
 
-.venue-brand small {
-  font : inherit;
-  color: #7fc8ff;
-}
-
-.venue-brand-mark {
-  display      : grid;
-  place-items  : center;
-  width        : 36px;
-  height       : 36px;
-  background   : #68bdff;
-  color        : #091a2c;
-  border-radius: 11px 2px;
+@media (min-width: 1280px) {
+  .venue-brand-header { width: 208px; }
 }
 
 .venue-nav {
@@ -179,10 +165,10 @@
   color       : #fff;
 }
 
-/* Shared vertical spacing for the homepage sections below the hero. */
+/* Shared homepage typography below the hero. */
 :is(.club-play, .nx-community, .nx-matches, .nx-section, .nx-games, .story-panel.nx-stories, .club-blog-preview, .nx-cta) {
   margin-block: 0;
-  padding-block: clamp(32px, 4vw, 56px);
+  padding-block: 0;
 
   & h2 {
     font: 650 clamp(32px, 3.6vw, 52px)/1.1 var(--display);
@@ -201,7 +187,7 @@
 }
 
 .club-play {
-  background: #0a121f;
+  background: var(--color-night);
   color     : var(--ink);
 }
 
@@ -210,7 +196,7 @@
   align-items    : end;
   justify-content: space-between;
   gap            : 15px;
-  margin         : 0 0 26px;
+  margin         : 0 0 18px;
 }
 
 .club-section-head h2,
@@ -452,7 +438,7 @@
 }
 
 .club-banner::after {
-  background: linear-gradient(90deg, #0a192ddd, #10264051 73%), linear-gradient(0deg, #0a121f8f, transparent 85%);
+  background: linear-gradient(90deg, #0a192ddd, #10264051 73%), linear-gradient(0deg, #0000008f, transparent 85%);
 }
 
 .club-banner .club-cover {
@@ -550,7 +536,7 @@
 
 .site-footer.venue-footer {
   margin-top: clamp(52px, 7vw, 94px);
-  background: #0b1524;
+  background: #000000;
   border-top: 1px solid var(--edge);
 }
 
@@ -776,19 +762,6 @@
 }
 
 @media (max-width:390px) {
-  .venue-brand {
-    font-size: 19px;
-  }
-
-  .venue-brand-mark {
-    width : 29px;
-    height: 29px;
-  }
-
-  .venue-brand-mark svg {
-    width: 16px;
-  }
-
   .venue-header .header-inner,
   .venue-header .header-actions {
     gap: 5px;
@@ -1185,13 +1158,12 @@
   position  : relative;
   isolation : isolate;
   overflow  : hidden;
-  background: #0a121f;
+  background: var(--color-night);
 }
 
 .nx-community-bg {
   object-fit: cover;
   z-index   : -2;
-  opacity   : .35;
 }
 
 .nx-community::after {
@@ -1199,7 +1171,7 @@
   position  : absolute;
   inset     : 0;
   z-index   : -1;
-  background: radial-gradient(ellipse 60% 70% at 80% 35%, #1c4c7e55, transparent 70%), linear-gradient(180deg, #0a121f 0%, #0a121fb3 18%, #0a121fb3 82%, #0a121f 100%);
+  background: linear-gradient(180deg, #000 0%, #02081366 16%, #02081399 78%, #000 100%);
 }
 
 .nx-community-layout {
@@ -1258,7 +1230,7 @@
 .nx-stats {
   display              : grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
-  margin               : clamp(48px, 8vw, 110px) 0 0;
+  margin               : var(--section-margin) 0 0;
 }
 
 .nx-stats>div {
@@ -1290,7 +1262,7 @@
 
 /* ---------- Match cards ---------- */
 .nx-matches {
-  background: #0a121f;
+  background: var(--color-night);
 }
 
 .nx-matches-head {
@@ -1298,7 +1270,7 @@
   justify-content: space-between;
   align-items    : flex-start;
   gap            : 24px;
-  margin-bottom  : clamp(32px, 5vw, 64px);
+  margin-bottom  : clamp(18px, 2.5vw, 28px);
 }
 
 .nx-matches-head h2 {
@@ -1478,14 +1450,13 @@
   overflow  : hidden;
   margin-top: 0;
   padding   : clamp(56px, 7vw, 90px) 0 0;
-  background: #0b1524;
+  background: #000000;
   border-top: 1px solid var(--edge);
 }
 
 .nx-footer-bg {
   object-fit: cover;
   z-index   : -2;
-  opacity   : .22;
 }
 
 .nx-footer::after {
@@ -1493,7 +1464,7 @@
   position  : absolute;
   inset     : 0;
   z-index   : -1;
-  background: linear-gradient(180deg, #0b1524, #0b1524cc 40%, #0b1524ee);
+  background: linear-gradient(180deg, #000, #020813a6 40%, #020813cc);
 }
 
 .nx-footer-top {
@@ -1640,7 +1611,7 @@
 }
 
 .nx-games {
-  background: #0a121f;
+  background: var(--color-night);
 }
 
 .nx-games .game-grid {
@@ -1671,7 +1642,7 @@ html.lenis body {
 
 /* ---------- ArenaX-inspired home sections ---------- */
 .nx-section {
-  background: #0a121f;
+  background: var(--color-night);
 }
 
 .nx-head {
@@ -1679,7 +1650,7 @@ html.lenis body {
   justify-content: space-between;
   align-items    : end;
   gap            : 20px;
-  margin-bottom  : clamp(28px, 4vw, 48px);
+  margin-bottom  : clamp(18px, 2.5vw, 28px);
 }
 
 .nx-head h2,
@@ -1869,7 +1840,7 @@ html.lenis body {
 }
 
 .nx-cta {
-  background: #0a121f;
+  background: var(--color-night);
   overflow  : hidden;
 }
 
@@ -1918,7 +1889,7 @@ html.lenis body {
 
 .nx-testimonials {
   margin : 0;
-  padding: clamp(32px, 4vw, 56px) 0;
+  padding: clamp(48px, 6vw, 88px) 0;
 }
 
 @media (max-width:860px) {
@@ -1951,11 +1922,11 @@ html.lenis body {
 }
 /* =====================================================================
    Inner pages — same look as the home page
-   (navy surfaces, centered photo banner, one title scale, no taglines)
+   (black background, centered photo banners and consistent typography)
    ===================================================================== */
 .inner-page {
-  --nx-bg     : #0a121f;
-  --nx-card   : #111f31;
+  --nx-bg     : var(--color-night);
+  --nx-card   : var(--surface);
   --nx-line   : #29405e;
   padding-bottom: clamp(56px, 7vw, 100px);
   background: var(--nx-bg);
@@ -1970,7 +1941,7 @@ html.lenis body {
   text-align     : center;
 }
 .inner-page .club-banner::after {
-  background: radial-gradient(ellipse 70% 70% at 50% 55%, #08162873, #081628c7 100%), linear-gradient(180deg, #071320d9, transparent 35%);
+  background: radial-gradient(ellipse 70% 70% at 50% 55%, #08162866, #08162880 100%), linear-gradient(180deg, #071320d9, transparent 35%);
 }
 .inner-page .club-banner .club-cover { object-position: center; }
 .inner-page .club-banner-body {
@@ -2011,8 +1982,6 @@ html.lenis body {
   text-transform: none;
 }
 .inner-page .club-editorial-card:first-child h2 { font-size: clamp(26px, 2.6vw, 36px); }
-.inner-page .subsection { margin-top: clamp(56px, 7vw, 100px); }
-.inner-page > :not(.club-banner):first-of-type, .inner-page > .club-banner + * { margin-top: clamp(48px, 6vw, 88px); }
 
 /* Cards and panels share the home card surface */
 .inner-page :is(.info-card, .game-card, .story-page-card, .editorial-section, .price-card, .faq-list details, .event-queue, .table-wrap, .station-option, .profile-form, .club-play-card, .club-editorial-card, .club-game-overview, .club-event-inventory a, .rental-controls, .rental-configurator, .rental-catalog button, .step-card, .perk-card, .story-panel, .club-article-body, .club-services, .match-row) {
@@ -2056,7 +2025,7 @@ html.lenis body {
 @media (max-width: 520px) { .cafe-menu-grid { grid-template-columns: minmax(0, 1fr); } }
 
 /* Gallery page */
-.nx-gallery-head { display: flex; justify-content: space-between; align-items: end; gap: 20px; flex-wrap: wrap; margin-bottom: clamp(24px, 3.5vw, 40px); }
+.nx-gallery-head { display: flex; justify-content: space-between; align-items: end; gap: 20px; flex-wrap: wrap; margin-bottom: clamp(18px, 2.5vw, 28px); }
 .nx-gallery-head h2 { margin: 0; }
 .nx-gallery-filters { display: flex; flex-wrap: wrap; gap: 8px; }
 .nx-gallery-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); grid-auto-rows: clamp(200px, 20vw, 280px); grid-auto-flow: dense; gap: clamp(10px, 1.4vw, 18px); }
@@ -2069,7 +2038,7 @@ html.lenis body {
 .nx-gallery-caption { position: absolute; z-index: 1; left: 16px; right: 56px; bottom: 14px; display: grid; gap: 2px; }
 .nx-gallery-caption small, .nx-lightbox figcaption small { color: var(--accent); font-size: 12px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; }
 .nx-gallery-caption strong { font: 650 clamp(18px, 1.5vw, 22px)/1.2 var(--display); }
-.nx-gallery-zoom { position: absolute; z-index: 1; right: 14px; bottom: 14px; display: grid; place-items: center; width: 36px; height: 36px; background: #0a121fcc; border: 1px solid var(--nx-line, #29405e); opacity: 0; transform: translateY(6px); transition: opacity .25s, transform .25s; }
+.nx-gallery-zoom { position: absolute; z-index: 1; right: 14px; bottom: 14px; display: grid; place-items: center; width: 36px; height: 36px; background: #000000cc; border: 1px solid var(--nx-line, #29405e); opacity: 0; transform: translateY(6px); transition: opacity .25s, transform .25s; }
 .nx-gallery-grid button:hover .nx-gallery-zoom, .nx-gallery-grid button:focus-visible .nx-gallery-zoom { opacity: 1; transform: none; }
 .nx-lightbox { width: min(1200px, 94vw); max-width: none; max-height: 92vh; padding: 0; border: 1px solid var(--nx-line, #29405e); background: #071320; color: #fff; overflow: visible; }
 .nx-lightbox::backdrop { background: #030810e6; backdrop-filter: blur(4px); }
@@ -2078,7 +2047,7 @@ html.lenis body {
 .nx-lightbox-photo img { object-fit: contain; }
 .nx-lightbox figcaption { display: flex; align-items: center; gap: 12px; padding: 14px 18px; font-weight: 700; }
 .nx-lightbox figcaption span { margin-left: auto; color: var(--muted); font-variant-numeric: tabular-nums; }
-.nx-lightbox button { position: absolute; display: grid; place-items: center; width: 46px; height: 46px; background: #0a121fe6; border: 1px solid var(--nx-line, #29405e); color: #fff; cursor: pointer; transition: border-color .2s, color .2s; }
+.nx-lightbox button { position: absolute; display: grid; place-items: center; width: 46px; height: 46px; background: #000000e6; border: 1px solid var(--nx-line, #29405e); color: #fff; cursor: pointer; transition: border-color .2s, color .2s; }
 .nx-lightbox button:hover { border-color: var(--accent); color: var(--accent); }
 .nx-lightbox-close { top: 12px; right: 12px; z-index: 2; }
 .nx-lightbox-prev, .nx-lightbox-next { top: 40%; }
@@ -2128,8 +2097,8 @@ html.lenis body {
 
 .about-page > .ab-who { grid-column: 1 / -1; }
 .ab-who { position: relative; isolation: isolate; overflow: hidden; margin-top: clamp(56px, 7vw, 100px); padding: clamp(56px, 7vw, 100px) 0; }
-.ab-who-bg { object-fit: cover; z-index: -2; opacity: .3; }
-.ab-who::after { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(180deg, #0a121f 0%, #0a121fb3 20%, #0a121fb3 80%, #0a121f 100%); }
+.ab-who-bg { object-fit: cover; z-index: -2; }
+.ab-who::after { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(180deg, #000 0%, #02081380 18%, #02081399 82%, #000 100%); }
 .ab-who-inner { width: min(1320px, calc(100% - 90px)); margin: 0 auto; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(28px, 5vw, 64px); align-items: center; }
 .ab-who-photo { position: relative; min-height: clamp(340px, 38vw, 520px); overflow: hidden; border: 1px solid var(--nx-line, #29405e); }
 .ab-who-copy > p { color: #c7ddf1; margin: 16px 0 0; }
@@ -2138,7 +2107,7 @@ html.lenis body {
 .ab-who-copy dd { margin: 0; color: #c7ddf1; }
 
 .ab-team { margin-top: clamp(56px, 7vw, 100px); text-align: center; }
-.ab-team h2 { margin-bottom: clamp(28px, 4vw, 48px); }
+.ab-team h2 { margin-bottom: clamp(18px, 2.5vw, 28px); }
 .ab-team ul { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: clamp(14px, 2.4vw, 32px); }
 .ab-team-photo { position: relative; aspect-ratio: 1; overflow: hidden; background: var(--nx-card, #111f31); border: 1px solid var(--nx-line, #29405e); transition: border-color .3s; }
 .ab-team li:hover .ab-team-photo { border-color: var(--accent); }
@@ -2165,7 +2134,7 @@ html.lenis body {
 .nx-tour-photo { position: relative; aspect-ratio: 16 / 10; overflow: hidden; }
 .nx-tour-photo img { object-fit: cover; transition: transform .8s var(--ease, ease); }
 .nx-tour-card:hover .nx-tour-photo img { transform: scale(1.05); }
-.nx-tour-prize { position: absolute; left: 16px; bottom: 16px; display: inline-flex; align-items: center; gap: 6px; padding: 7px 12px; background: #0a121fd9; border: 1px solid #29405e; font-weight: 700; font-size: 14px; color: #fff; }
+.nx-tour-prize { position: absolute; left: 16px; bottom: 16px; display: inline-flex; align-items: center; gap: 6px; padding: 7px 12px; background: #000000d9; border: 1px solid #29405e; font-weight: 700; font-size: 14px; color: #fff; }
 .nx-tour-prize svg { color: var(--accent); }
 .nx-tour-body { display: flex; flex-direction: column; flex: 1; padding: clamp(20px, 2.4vw, 32px); }
 .nx-tour-body h3 { margin: 10px 0 8px; }
@@ -2175,7 +2144,7 @@ html.lenis body {
 .nx-team-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(16px, 2vw, 28px); }
 .nx-team-card { display: grid; grid-template-columns: clamp(120px, 14vw, 190px) minmax(0, 1fr); gap: clamp(18px, 2.4vw, 32px); align-items: center; padding: clamp(18px, 2.2vw, 28px); background: #111f31; border: 1px solid #29405e; transition: border-color .3s, transform .3s; }
 .nx-team-card:hover { border-color: var(--accent); transform: translateY(-4px); }
-.nx-team-photo { position: relative; aspect-ratio: 1; overflow: hidden; background: #0a121f; border: 1px solid #29405e; }
+.nx-team-photo { position: relative; aspect-ratio: 1; overflow: hidden; background: var(--color-night); border: 1px solid #29405e; }
 .nx-team-photo img { object-fit: cover; }
 .nx-team-card .nx-badge { display: inline-block; }
 .nx-team-card h3 { margin: 0 0 8px; }
@@ -2197,3 +2166,29 @@ html.lenis body {
 .inner-page .planner-block legend { font: 650 clamp(22px, 2vw, 28px)/1.2 var(--display); }
 .inner-page .station-body strong { font: 650 clamp(20px, 1.7vw, 24px)/1.2 var(--display); }
 .inner-page .summary-tag { font: 650 clamp(24px, 2.2vw, 32px)/1.1 var(--display); }
+
+/* Apply the vertical margin once per page block, including community stats. */
+#main {
+  --section-margin: clamp(56px, 7vw, 100px);
+}
+
+#main :is(.home-page, .inner-page) > * + * {
+  margin-top: var(--section-margin);
+}
+
+/* A wrapper already receives the page margin. */
+#main .inner-page > * > .subsection:first-child {
+  margin-top: 0;
+}
+
+#main .inner-page .inner-heading:first-child {
+  margin-top: 0;
+}
+
+#main .inner-page .inner-heading {
+  margin-bottom: 0;
+}
+
+#main .inner-page .inner-heading + * {
+  margin-top: clamp(16px, 2vw, 28px);
+}

@@ -1,5 +1,6 @@
 "use client";
 
+import { InnerContent } from "@/types/template.type";
 import { useEffect, useState } from "react";
 import Image from "next/image";
 import { AnimatePresence, motion, useReducedMotion } from "framer-motion";
@@ -31,7 +32,7 @@ export default function PlayerStoryCarousel() {
         key={index === previous ? "left" : "right"}
         className={`story-side ${index === previous ? "story-side-left" : "story-side-right"}`}
         type="button"
-        aria-label={`Show ${playerStories[index].title}`}
+        aria-label={`${InnerContent.storyLabels.show} ${playerStories[index].title}`}
         onClick={() => goTo(index, index === previous ? -1 : 1)}
       >
         <AnimatePresence initial={false}>
@@ -45,7 +46,7 @@ export default function PlayerStoryCarousel() {
           <motion.article
             key={story.id}
             className="story-feature"
-            aria-label={`Story ${active + 1} of ${total}`}
+            aria-label={`${InnerContent.storyLabels.story} ${active + 1} ${InnerContent.storyLabels.of} ${total}`}
             custom={direction}
             initial={reduceMotion ? false : { opacity: 0, x: direction * 70, scale: .97 }}
             animate={{ opacity: 1, x: 0, scale: 1 }}

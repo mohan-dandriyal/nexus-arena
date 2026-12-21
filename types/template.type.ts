@@ -4,6 +4,7 @@ const category = data.categories.NexusArena;
 const templateData = category.sections;
 
 /* ---------- Common ---------- */
+export const InnerContent = data.common.InnerContent;
 export const SiteData = data.common.Metadata;
 export const ContactInfo = data.common.Contact;
 export const HeaderData = data.common.Header.variants.NexusArenaHeader1;

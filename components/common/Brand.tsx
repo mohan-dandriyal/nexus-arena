@@ -1,9 +1,11 @@
+import Image from "next/image";
 import Link from "next/link";
-import { MoveUpRight } from "lucide-react";
+import { SiteData } from "@/types/template.type";
+
+const { homeHref, homeLabel, logo } = SiteData.brand;
 
 export default function Brand({ variant = "header" }: { variant?: "header" | "footer" }) {
-  return <Link className={`brand venue-brand venue-brand-${variant}`} href="/" aria-label="Nexus Arena home">
-    <span className="venue-brand-mark"><MoveUpRight size={24} strokeWidth={3}/></span>
-    <span>NEXUS <small>ARENA</small></span>
+  return <Link className={`brand venue-brand venue-brand-${variant}`} href={homeHref} aria-label={homeLabel}>
+    <Image src={logo.src} width={logo.width} height={logo.height} alt={logo.alt} className="venue-brand-image" quality={92} sizes={variant === "header" ? "(min-width: 1280px) 208px, 164px" : "196px"} preload={variant === "header"}/>
   </Link>;
 }

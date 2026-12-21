@@ -11,6 +11,8 @@ export const revealSelector = [
   ".about-media", ".about-copy", ".footer-cta", ".footer-grid > div", ".cafe-visit-inner > div", ".station-option",
 ].join(",");
 
+const isHydrated = (el: Element) => Object.keys(el).some(key => key.startsWith("__reactFiber$"));
+
 export default function ScrollReveal() {
   const pathname = usePathname();
 
@@ -19,6 +21,8 @@ export default function ScrollReveal() {
     const bound = new WeakSet<Element>();
     let frame = 0;
     let timer = 0;
+    let retry = 0;
+    let retries = 0;
     let mutations: MutationObserver | null = null;
 
     const observer = new IntersectionObserver(entries => {
@@ -32,11 +36,15 @@ export default function ScrollReveal() {
     const scan = () => {
       cancelAnimationFrame(frame);
       frame = requestAnimationFrame(() => {
+        let pending = false;
         document.querySelectorAll(revealSelector).forEach(el => {
           if (bound.has(el)) return;
+          // Leave elements React has not hydrated yet; touching their classes causes a hydration mismatch.
+          if (!isHydrated(el) && retries < 40) { pending = true; return; }
           bound.add(el);
           observer.observe(el);
         });
+        if (pending && retries < 40) { retries++; retry = window.setTimeout(scan, 150); }
       });
     };
 
@@ -55,6 +63,7 @@ export default function ScrollReveal() {
     return () => {
       window.removeEventListener("load", start);
       window.clearTimeout(timer);
+      window.clearTimeout(retry);
       cancelAnimationFrame(frame);
       observer.disconnect();
       mutations?.disconnect();
